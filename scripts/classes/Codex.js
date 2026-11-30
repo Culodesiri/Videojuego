@@ -13,7 +13,7 @@ export class Codex {
     this.render();
   }
   render() {
-    const { data, unlocked } = this.game;
+    const {data, unlocked} = this.game;
     const available = [...data.characters, ...data.unlockables.filter(c => unlocked.has(c.id))];
     const query = this.$('codex-search').value.toLocaleLowerCase().trim();
     const holder = this.$('codex-roster');
@@ -37,10 +37,10 @@ export class Codex {
     const f = Fighter.fromData(c, this.game.data);
     const panel = this.$('codex-detail');
     panel.hidden = false;
-    const labels = { damage: 'Ataque', buff: 'Mejora', heal: 'Curación', guard: 'Defensa', focus: 'Concentración' };
+    const labels = {damage:'Ataque',buff:'Mejora',heal:'Curación',guard:'Defensa',focus:'Concentración'};
     const skillCard = s => `<div class="codex-skill ${s.ultimate ? 'codex-ultimate' : ''}"><h4>${s.fx || '忍'} ${s.name}</h4><small>${s.ultimate ? 'Técnica definitiva · 100 % de energía · 1 uso por combate' : labels[s.type] || s.type} · Chakra: ${f.skillCost(s)}</small><p>${s.desc || ''}</p><small>${s.type === 'damage' ? `Potencia base: ${s.power} · Precisión base: ${s.acc}%` : s.type === 'heal' ? `Curación base: ${s.power} PV` : ''}${s.selfDamage ? ` · Daño propio: ${s.selfDamage} PV` : ''}</small></div>`;
     panel.innerHTML = `<header class="codex-header"><div class="portrait"></div><div><h2>${c.name}</h2><p>Vida ${c.stats.hp} · Chakra ${c.stats.chakra}</p><p>Ataque ${c.stats.attack} · Defensa ${c.stats.defense} · Velocidad ${c.stats.speed}</p></div></header><div class="codex-passive"><h3>Pasiva: ${c.passive?.name || 'Ninguna'}</h3><p>${c.passive?.desc || ''}</p></div><h3>Técnicas propias</h3><div class="codex-skills">${f.skills.filter(s => !this.game.data.common.includes(s.id)).map(skillCard).join('')}</div><h3>Acciones comunes</h3><div class="codex-skills">${f.skills.filter(s => this.game.data.common.includes(s.id)).map(skillCard).join('')}</div><p class="codex-note">Valores de la versión jugable. El daño final depende del combate, las defensas y las pasivas.</p>`;
     this.game.ui.renderPortrait(panel.querySelector('.portrait'), c);
-    panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
   }
 }

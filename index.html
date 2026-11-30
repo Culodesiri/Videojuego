@@ -1,13 +1,11 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shinobi Duel</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
   <button id="btn-mute" title="Silenciar">🔊</button>
   <button id="btn-menu" hidden>← Volver al menú</button>
@@ -24,20 +22,11 @@
       <button id="btn-reset-progress" class="reset-progress" disabled>↺ Restablecer progreso</button>
       <p id="reset-status" role="status" aria-live="polite"></p>
     </section>
-    <section id="screen-scrolls" class="screen">
-      <h2>Archivo de pergaminos shinobi</h2>
-      <p id="scroll-progress"></p>
-      <div id="scroll-list"></div>
-      <h2>Galería de finales</h2>
-      <div id="ending-gallery"></div><button id="btn-scroll-back" class="primary">Volver al menú</button>
-    </section>
+    <section id="screen-scrolls" class="screen"><h2>Archivo de pergaminos shinobi</h2><p id="scroll-progress"></p><div id="scroll-list"></div><h2>Galería de finales</h2><div id="ending-gallery"></div><button id="btn-scroll-back" class="primary">Volver al menú</button></section>
     <section id="screen-codex" class="screen">
-      <h2>Enciclopedia Shinobi</h2>
-      <p id="codex-count"></p>
-      <label for="codex-search">Buscar personaje</label><input id="codex-search" type="search"
-        placeholder="Nombre del shinobi">
-      <div id="codex-roster"></div>
-      <article id="codex-detail" hidden></article>
+      <h2>Enciclopedia Shinobi</h2><p id="codex-count"></p>
+      <label for="codex-search">Buscar personaje</label><input id="codex-search" type="search" placeholder="Nombre del shinobi">
+      <div id="codex-roster"></div><article id="codex-detail" hidden></article>
       <button id="btn-codex-back" class="primary">Volver al menú</button>
     </section>
     <section id="screen-roster" class="screen">
@@ -55,18 +44,11 @@
         <div id="choice-options"></div>
       </div>
     </section>
-    <section id="screen-survival" class="screen">
-      <h2>Resistencia shinobi</h2>
-      <p id="survival-info"></p>
-      <p id="survival-record"></p><button id="btn-survival-next" class="primary">Siguiente combate</button>
-    </section>
+    <section id="screen-survival" class="screen"><h2>Resistencia shinobi</h2><p id="survival-info"></p><p id="survival-record"></p><button id="btn-survival-next" class="primary">Siguiente combate</button></section>
     <section id="screen-shop" class="screen">
-      <h2>🏮 Tienda shinobi</h2>
-      <p>Un descanso antes de volver al combate. Las mejoras duran solo esta partida.</p>
-      <p id="shop-balance" aria-live="polite"></p>
-      <p id="shop-stats"></p>
-      <div id="shop-items"></div>
-      <p id="shop-message" role="status"></p>
+      <h2>🏮 Tienda shinobi</h2><p>Un descanso antes de volver al combate. Las mejoras duran solo esta partida.</p>
+      <p id="shop-balance" aria-live="polite"></p><p id="shop-stats"></p>
+      <div id="shop-items"></div><p id="shop-message" role="status"></p>
       <button id="btn-shop-next" class="primary">Continuar supervivencia →</button>
     </section>
     <section id="screen-bracket" class="screen">
@@ -89,21 +71,15 @@
           <h3 id="enemy-name"></h3>
           <div class="bar hp"><i id="enemy-hp"></i></div><small id="enemy-hp-text"></small>
           <div class="bar chakra"><i id="enemy-chakra"></i></div><small id="enemy-chakra-text"></small>
-          <div class="bar ultimate"><i id="enemy-ultimate"></i></div><small id="enemy-ultimate-text"></small>
-          <div class="status" id="enemy-status"></div>
+          <div class="bar ultimate"><i id="enemy-ultimate"></i></div><small id="enemy-ultimate-text"></small><div class="status" id="enemy-status"></div>
         </div>
-        <div class="sprite" id="enemy-panel">
-          <div class="portrait" id="enemy-portrait"></div>
-        </div>
-        <div class="sprite" id="player-panel">
-          <div class="portrait" id="player-portrait"></div>
-        </div>
+        <div class="sprite" id="enemy-panel"><div class="portrait" id="enemy-portrait"></div></div>
+        <div class="sprite" id="player-panel"><div class="portrait" id="player-portrait"></div></div>
         <div class="info" id="player-info">
           <h3 id="player-name"></h3>
           <div class="bar hp"><i id="player-hp"></i></div><small id="player-hp-text"></small>
           <div class="bar chakra"><i id="player-chakra"></i></div><small id="player-chakra-text"></small>
-          <div class="bar ultimate"><i id="player-ultimate"></i></div><small id="player-ultimate-text"></small>
-          <div class="status" id="player-status"></div>
+          <div class="bar ultimate"><i id="player-ultimate"></i></div><small id="player-ultimate-text"></small><div class="status" id="player-status"></div>
         </div>
         <div class="banner" id="banner"></div>
       </div>
@@ -113,12 +89,7 @@
       </div>
     </section>
     <section id="screen-champion" class="screen">
-      <div class="champion-content">
-        <div class="champion-trophy">🏆</div>
-        <h2>¡Campeón del torneo!</h2>
-        <p>Has vencido a los cinco rivales.</p>
-        <p>¡Enhorabuena, shinobi!</p>
-      </div>
+      <div class="champion-content"><div class="champion-trophy">🏆</div><h2>¡Campeón del torneo!</h2><p>Has vencido a los cinco rivales.</p><p>¡Enhorabuena, shinobi!</p></div>
     </section>
     <section id="screen-result" class="screen">
       <h2 id="result-title"></h2>
@@ -128,5 +99,4 @@
   </main>
   <script type="module" src="scripts/app.js"></script>
 </body>
-
 </html>

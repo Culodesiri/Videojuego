@@ -55,7 +55,7 @@ export class BattleSystem {
       return;
     }
     if (!skill || (!actor.canUse(skill) && !(this.secret && actor === this.enemy && skill.id === actor.data.chargedSkill))) return;
-    if (skill.ultimate) { actor.ultimateUsed = true; actor.ultimate = 0; this.log(events, "ultimate", actor, { skill }); }
+    if (skill.ultimate) { actor.ultimateUsed = true; actor.ultimate = 0; this.log(events, "ultimate", actor, {skill}); }
     else actor.gainUltimate(skill.type === "damage" ? 18 : 10);
     actor.chakra = Math.max(0, actor.chakra - actor.skillCost(skill));
     this.log(events, 'use', actor, { skill });
@@ -84,7 +84,7 @@ export class BattleSystem {
     const exposedBoss = this.secret && target === this.enemy && this.exposed;
     if (!exposedBoss && this.rng() * 100 >= skill.acc) { this.log(events, 'miss', target); return; }
 
-    const dodge = { sasuke: .10, obito: .12, minato: .15 }[target.passiveId] || 0;
+    const dodge = {sasuke:.10, obito:.12, minato:.15}[target.passiveId] || 0;
     if (!exposedBoss && dodge && this.rng() < dodge) { this.log(events, 'passive', target, { detail: 'esquiva el ataque' }); return; }
     let damage = skill.power * (actor.stat('attack') / (target.stat('defense') * (actor.passiveId === 'pain' ? .85 : 1))) * (0.9 + this.rng() * 0.2);
     const crit = this.rng() < 0.1;
@@ -99,9 +99,9 @@ export class BattleSystem {
     if (actor === this.player) this.damageDealt += damage;
     this.log(events, 'damage', target, { amount: damage, crit, skill });
 
-    if (!revived && target.revived) this.log(events, 'passive', target, { detail: 'sobrevive al golpe mortal' });
+    if (!revived && target.revived) this.log(events, 'passive', target, {detail: 'sobrevive al golpe mortal'});
     if (actor.passiveId === 'itachi' && target.alive && !target.stunned && !target.stunResist && this.rng() < .10) {
-      target.stunned = true; this.log(events, 'passive', actor, { detail: 'aturde al rival' });
+      target.stunned = true; this.log(events, 'passive', actor, {detail: 'aturde al rival'});
     }
     const fx = skill.effect;
     if (!fx || !target.alive) return;
@@ -119,16 +119,16 @@ export class BattleSystem {
     if (fighter.burn) {
       const revived = fighter.revived;
       fighter.takeDamage(fighter.burn.damage);
-      if (!revived && fighter.revived) this.log(events, "passive", fighter, { detail: "sobrevive a las quemaduras" });
+      if (!revived && fighter.revived) this.log(events, "passive", fighter, {detail: "sobrevive a las quemaduras"});
       this.log(events, 'burn', fighter, { amount: fighter.burn.damage });
       if (--fighter.burn.turns <= 0) fighter.burn = null;
     }
     if (!fighter.alive) return;
     fighter.passiveTurns++;
-    const regen = { tsunade: .03, hashirama: .04 }[fighter.passiveId];
+    const regen = {tsunade:.03, hashirama:.04}[fighter.passiveId];
     if (regen && fighter.hp < fighter.maxHp) {
       const before = fighter.hp; fighter.heal(Math.round(fighter.maxHp * regen));
-      this.log(events, 'passive', fighter, { detail: `recupera ${fighter.hp - before} de vida` });
+      this.log(events, 'passive', fighter, {detail: `recupera ${fighter.hp-before} de vida`});
     }
     if (fighter.passiveId === 'jiraiya') fighter.gainChakra(3);
     fighter.tickBuffs();

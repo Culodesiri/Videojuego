@@ -41,11 +41,22 @@ export class UIManager {
   renderPortrait(element, character) {
     element.style.background = `linear-gradient(135deg,${character.colors[0]},${character.colors[1]})`;
     element.textContent = character.symbol;
-    if (!character.image) return;
-    const image = new Image();
-    image.alt = character.name;
-    image.onload = () => { element.textContent = ''; element.appendChild(image); };
-    image.src = character.image;
+    const request = Symbol('portrait');
+    element.portraitRequest = request;
+    const data = character.data || character;
+    const paths = [...new Set([character.image, data.imageFallback].filter(Boolean))];
+    const load = (index) => {
+      if (element.portraitRequest !== request || index >= paths.length) return;
+      const image = new Image();
+      image.alt = character.name;
+      image.onload = () => {
+        if (element.portraitRequest !== request) return;
+        element.replaceChildren(image);
+      };
+      image.onerror = () => load(index + 1);
+      image.src = paths[index];
+    };
+    load(0);
   }
 
   // Tournament path: the player, every rival in order (done / current / pending) and the trophy.
@@ -78,7 +89,7 @@ export class UIManager {
 
   nextScene() {
     if (!this.sceneBag.length) {
-      this.sceneBag = ['forest', 'valley', 'ruins', 'desert', 'snow', 'rain', 'coast'];
+      this.sceneBag = ['forest','valley','ruins','desert','snow','rain','coast'];
       for (let i = this.sceneBag.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [this.sceneBag[i], this.sceneBag[j]] = [this.sceneBag[j], this.sceneBag[i]];

@@ -1058,12 +1058,13 @@
       "taunt": "Aunque todos me dieran la espalda, nunca renuncié a mi sueño.",
       "reply": "No pienso rendirme. ¡Aquí estoy!",
       "defeat": "Tsk... ¡Esto no ha terminado, dattebayo!",
-      "image": "assets/characters/naruto.jpg",
+      "image": "assets/characters/naruto.png",
       "passive": {
         "id": "naruto",
         "name": "Voluntad de fuego",
         "desc": "+15 % de ataque con menos del 30 % de vida."
-      }
+      },
+      "imageFallback": "assets/characters/naruto.jpg"
     },
     {
       "id": "sasuke",
@@ -1091,12 +1092,13 @@
       "taunt": "Hay una noche que jamás olvidaré. No dejaré que nadie se interponga en mi camino.",
       "reply": "Veremos quién se arrepiente.",
       "defeat": "Imposible... ¿Cómo he perdido?",
-      "image": "assets/characters/sasuke.jpg",
+      "image": "assets/characters/sasuke.png",
       "passive": {
         "id": "sasuke",
         "name": "Sharingan",
         "desc": "10 % de esquiva adicional."
-      }
+      },
+      "imageFallback": "assets/characters/sasuke.jpg"
     },
     {
       "id": "lee",
@@ -1124,12 +1126,13 @@
       "taunt": "No necesito dominar el ninjutsu para demostrar que puedo convertirme en un gran ninja.",
       "reply": "¡Con todas mis fuerzas!",
       "defeat": "He perdido... ¡pero entrenaré el doble!",
-      "image": "assets/characters/lee.jpg",
+      "image": "assets/characters/lee.png",
       "passive": {
         "id": "lee",
         "name": "Esfuerzo incansable",
         "desc": "+3 % de ataque por ronda completada, máximo 15 %."
-      }
+      },
+      "imageFallback": "assets/characters/lee.jpg"
     },
     {
       "id": "gaara",
@@ -1157,12 +1160,13 @@
       "taunt": "Durante años solo confié en mí. Ahora sé lo que significa proteger a otros.",
       "reply": "No me asusta tu arena.",
       "defeat": "Así que... esto es la derrota.",
-      "image": "assets/characters/gaara.jpg",
+      "image": "assets/characters/gaara.png",
       "passive": {
         "id": "gaara",
         "name": "Defensa absoluta",
         "desc": "12 % menos de daño de ataques."
-      }
+      },
+      "imageFallback": "assets/characters/gaara.jpg"
     },
     {
       "id": "kakashi",
@@ -1190,12 +1194,13 @@
       "taunt": "Mi ojo ha visto demasiadas batallas. Veamos qué puedes enseñarme hoy.",
       "reply": "Entonces te mostraré una que no conoces.",
       "defeat": "Vaya... has aprendido más rápido que yo.",
-      "image": "assets/characters/kakashi.jpg",
+      "image": "assets/characters/kakashi.png",
       "passive": {
         "id": "kakashi",
         "name": "Ninja copia",
         "desc": "10 % menos de coste de chakra."
-      }
+      },
+      "imageFallback": "assets/characters/kakashi.jpg"
     },
     {
       "id": "itachi",
@@ -1223,12 +1228,13 @@
       "taunt": "A veces los ojos muestran exactamente lo que alguien quiere que veas.",
       "reply": "No caeré en tus ilusiones.",
       "defeat": "Ya veo... Mereces ese poder.",
-      "image": "assets/characters/itachi.jpg",
+      "image": "assets/characters/itachi.png",
       "passive": {
         "id": "itachi",
         "name": "Genjutsu",
         "desc": "10 % de aturdir al acertar un ataque."
-      }
+      },
+      "imageFallback": "assets/characters/itachi.jpg"
     },
     {
       "id": "tsunade",
@@ -1256,12 +1262,13 @@
       "taunt": "He salvado muchas vidas con estas manos. También sé lo que pueden destruir.",
       "reply": "Pues yo no pienso apartarme.",
       "defeat": "Hmpf... Has apostado bien.",
-      "image": "assets/characters/tsunade.jpg",
+      "image": "assets/characters/tsunade.png",
       "passive": {
         "id": "tsunade",
         "name": "Regeneración",
         "desc": "Recupera 3 % de vida por ronda."
-      }
+      },
+      "imageFallback": "assets/characters/tsunade.jpg"
     },
     {
       "id": "jiraiya",
@@ -1289,12 +1296,13 @@
       "taunt": "He viajado por muchas tierras buscando a quien cambiará el mundo. ¿Serás tú?",
       "reply": "Ermitaño o no, no me detendrás.",
       "defeat": "Jajaja... ¡Me has dejado sin palabras!",
-      "image": "assets/characters/jiraiya.jpg",
+      "image": "assets/characters/jiraiya.png",
       "passive": {
         "id": "jiraiya",
         "name": "Energía natural",
         "desc": "3 puntos extra de chakra por ronda."
-      }
+      },
+      "imageFallback": "assets/characters/jiraiya.jpg"
     }
   ],
   "story": {
@@ -1351,7 +1359,7 @@
       "id": "madara",
       "name": "Madara Uchiha",
       "symbol": "?",
-      "image": "assets/characters/madara.webp",
+      "image": "assets/characters/madara.png",
       "colors": [
         "#210d23",
         "#080810"
@@ -1377,14 +1385,15 @@
         "id": "madara",
         "name": "Orgullo Uchiha",
         "desc": "+12 % de ataque con menos del 50 % de vida."
-      }
+      },
+      "imageFallback": "assets/characters/madara.webp"
     },
     {
       "id": "obito",
       "name": "Obito Uchiha",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/obito.webp",
+      "image": "assets/characters/obito.png",
       "colors": [
         "#443344",
         "#141422"
@@ -1409,14 +1418,15 @@
         "id": "obito",
         "name": "Kamui",
         "desc": "12 % de esquiva adicional."
-      }
+      },
+      "imageFallback": "assets/characters/obito.webp"
     },
     {
       "id": "orochimaru",
       "name": "Orochimaru",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/orochimaru.webp",
+      "image": "assets/characters/orochimaru.png",
       "colors": [
         "#443344",
         "#141422"
@@ -1441,14 +1451,15 @@
         "id": "orochimaru",
         "name": "Inmortalidad",
         "desc": "Sobrevive una vez por combate a daño letal con 10 % de vida."
-      }
+      },
+      "imageFallback": "assets/characters/orochimaru.webp"
     },
     {
       "id": "pain",
       "name": "Pain",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/pain.webp",
+      "image": "assets/characters/pain.png",
       "colors": [
         "#443344",
         "#141422"
@@ -1473,14 +1484,15 @@
         "id": "pain",
         "name": "Rinnegan",
         "desc": "Ignora 15 % de defensa enemiga."
-      }
+      },
+      "imageFallback": "assets/characters/pain.webp"
     },
     {
       "id": "minato",
       "name": "Minato Namikaze",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/minato.webp",
+      "image": "assets/characters/minato.png",
       "colors": [
         "#443344",
         "#141422"
@@ -1505,14 +1517,15 @@
         "id": "minato",
         "name": "Relámpago amarillo",
         "desc": "15 % de esquiva adicional."
-      }
+      },
+      "imageFallback": "assets/characters/minato.webp"
     },
     {
       "id": "hashirama",
       "name": "Hashirama Senju",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/hashirama.webp",
+      "image": "assets/characters/hashirama.png",
       "colors": [
         "#52615a",
         "#171b25"
@@ -1537,14 +1550,15 @@
         "id": "hashirama",
         "name": "Células Senju",
         "desc": "Recupera 4 % de vida por ronda."
-      }
+      },
+      "imageFallback": "assets/characters/hashirama.webp"
     },
     {
       "id": "gai",
       "name": "Might Gai",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/gai.webp",
+      "image": "assets/characters/gai.png",
       "colors": [
         "#52615a",
         "#171b25"
@@ -1569,14 +1583,15 @@
         "id": "gai",
         "name": "Poder de la juventud",
         "desc": "+20 % de ataque con menos del 25 % de vida."
-      }
+      },
+      "imageFallback": "assets/characters/gai.webp"
     },
     {
       "id": "kaguya",
       "name": "Kaguya Ōtsutsuki",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/kaguya.jpg",
+      "image": "assets/characters/kaguya.png",
       "colors": [
         "#52615a",
         "#171b25"
@@ -1601,7 +1616,8 @@
         "id": "kaguya",
         "name": "Origen del chakra",
         "desc": "15 % más de carga de ulti."
-      }
+      },
+      "imageFallback": "assets/characters/kaguya.jpg"
     }
   ],
   "bosses": [
@@ -1609,7 +1625,7 @@
       "id": "secret",
       "name": "Madara Uchiha",
       "symbol": "?",
-      "image": "assets/characters/madara.webp",
+      "image": "assets/characters/madara.png",
       "colors": [
         "#210d23",
         "#080810"
@@ -1640,14 +1656,15 @@
         "id": "madara",
         "name": "Orgullo Uchiha",
         "desc": "+12 % de ataque con menos del 50 % de vida."
-      }
+      },
+      "imageFallback": "assets/characters/madara.webp"
     },
     {
       "id": "secret",
       "name": "Obito Uchiha",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/obito.webp",
+      "image": "assets/characters/obito.png",
       "colors": [
         "#443344",
         "#141422"
@@ -1679,14 +1696,15 @@
         "id": "obito",
         "name": "Kamui",
         "desc": "12 % de esquiva adicional."
-      }
+      },
+      "imageFallback": "assets/characters/obito.webp"
     },
     {
       "id": "secret",
       "name": "Orochimaru",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/orochimaru.webp",
+      "image": "assets/characters/orochimaru.png",
       "colors": [
         "#443344",
         "#141422"
@@ -1718,14 +1736,15 @@
         "id": "orochimaru",
         "name": "Inmortalidad",
         "desc": "Sobrevive una vez por combate a daño letal con 10 % de vida."
-      }
+      },
+      "imageFallback": "assets/characters/orochimaru.webp"
     },
     {
       "id": "secret",
       "name": "Pain",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/pain.webp",
+      "image": "assets/characters/pain.png",
       "colors": [
         "#443344",
         "#141422"
@@ -1757,14 +1776,15 @@
         "id": "pain",
         "name": "Rinnegan",
         "desc": "Ignora 15 % de defensa enemiga."
-      }
+      },
+      "imageFallback": "assets/characters/pain.webp"
     },
     {
       "id": "secret",
       "name": "Minato Namikaze",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/minato.webp",
+      "image": "assets/characters/minato.png",
       "colors": [
         "#443344",
         "#141422"
@@ -1796,14 +1816,15 @@
         "id": "minato",
         "name": "Relámpago amarillo",
         "desc": "15 % de esquiva adicional."
-      }
+      },
+      "imageFallback": "assets/characters/minato.webp"
     },
     {
       "id": "secret",
       "name": "Hashirama Senju",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/hashirama.webp",
+      "image": "assets/characters/hashirama.png",
       "colors": [
         "#52615a",
         "#171b25"
@@ -1835,14 +1856,15 @@
         "id": "hashirama",
         "name": "Células Senju",
         "desc": "Recupera 4 % de vida por ronda."
-      }
+      },
+      "imageFallback": "assets/characters/hashirama.webp"
     },
     {
       "id": "secret",
       "name": "Might Gai",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/gai.webp",
+      "image": "assets/characters/gai.png",
       "colors": [
         "#52615a",
         "#171b25"
@@ -1874,14 +1896,15 @@
         "id": "gai",
         "name": "Poder de la juventud",
         "desc": "+20 % de ataque con menos del 25 % de vida."
-      }
+      },
+      "imageFallback": "assets/characters/gai.webp"
     },
     {
       "id": "secret",
       "name": "Kaguya Ōtsutsuki",
       "rank": 6,
       "symbol": "忍",
-      "image": "assets/characters/kaguya.jpg",
+      "image": "assets/characters/kaguya.png",
       "colors": [
         "#52615a",
         "#171b25"
@@ -1913,7 +1936,8 @@
         "id": "kaguya",
         "name": "Origen del chakra",
         "desc": "15 % más de carga de ulti."
-      }
+      },
+      "imageFallback": "assets/characters/kaguya.jpg"
     }
   ]
 }
