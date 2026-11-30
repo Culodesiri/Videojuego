@@ -81,13 +81,14 @@ export class BattleSystem {
   }
 
   attack(actor, target, skill, events) {
-    if (this.rng() * 100 >= skill.acc) { this.log(events, 'miss', target); return; }
+    const exposedBoss = this.secret && target === this.enemy && this.exposed;
+    if (!exposedBoss && this.rng() * 100 >= skill.acc) { this.log(events, 'miss', target); return; }
 
     let damage = skill.power * (actor.stat('attack') / target.stat('defense')) * (0.9 + this.rng() * 0.2);
     const crit = this.rng() < 0.1;
     if (crit) damage *= 1.5;
     if (target.guarding) damage *= 0.4;
-    if (this.secret && target === this.enemy && this.exposed) damage *= 1.65;
+    if (exposedBoss) damage *= 1.65;
     damage = Math.max(1, Math.round(damage));
 
     target.takeDamage(damage);
