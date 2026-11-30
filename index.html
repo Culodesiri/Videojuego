@@ -18,10 +18,17 @@
       <button id="btn-start" class="primary secondary">🏆 Torneo</button>
       <button id="btn-survival" class="primary secondary">⚔ Modo Supervivencia</button>
       <button id="btn-scrolls" class="primary secondary">📜 Archivo de pergaminos</button>
+      <button id="btn-codex" class="primary secondary">📚 Enciclopedia Shinobi</button>
       <button id="btn-reset-progress" class="reset-progress" disabled>↺ Restablecer progreso</button>
       <p id="reset-status" role="status" aria-live="polite"></p>
     </section>
     <section id="screen-scrolls" class="screen"><h2>Archivo de pergaminos shinobi</h2><p id="scroll-progress"></p><div id="scroll-list"></div><h2>Galería de finales</h2><div id="ending-gallery"></div><button id="btn-scroll-back" class="primary">Volver al menú</button></section>
+    <section id="screen-codex" class="screen">
+      <h2>Enciclopedia Shinobi</h2><p id="codex-count"></p>
+      <label for="codex-search">Buscar personaje</label><input id="codex-search" type="search" placeholder="Nombre del shinobi">
+      <div id="codex-roster"></div><article id="codex-detail" hidden></article>
+      <button id="btn-codex-back" class="primary">Volver al menú</button>
+    </section>
     <section id="screen-roster" class="screen">
       <h2>Elige tu shinobi</h2>
       <div id="roster"></div>

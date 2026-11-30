@@ -1058,7 +1058,12 @@
       "taunt": "Aunque todos me dieran la espalda, nunca renuncié a mi sueño.",
       "reply": "No pienso rendirme. ¡Aquí estoy!",
       "defeat": "Tsk... ¡Esto no ha terminado, dattebayo!",
-      "image": "assets/characters/naruto.jpg"
+      "image": "assets/characters/naruto.jpg",
+      "passive": {
+        "id": "naruto",
+        "name": "Voluntad de fuego",
+        "desc": "+15 % de ataque con menos del 30 % de vida."
+      }
     },
     {
       "id": "sasuke",
@@ -1086,7 +1091,12 @@
       "taunt": "Hay una noche que jamás olvidaré. No dejaré que nadie se interponga en mi camino.",
       "reply": "Veremos quién se arrepiente.",
       "defeat": "Imposible... ¿Cómo he perdido?",
-      "image": "assets/characters/sasuke.jpg"
+      "image": "assets/characters/sasuke.jpg",
+      "passive": {
+        "id": "sasuke",
+        "name": "Sharingan",
+        "desc": "10 % de esquiva adicional."
+      }
     },
     {
       "id": "lee",
@@ -1114,7 +1124,12 @@
       "taunt": "No necesito dominar el ninjutsu para demostrar que puedo convertirme en un gran ninja.",
       "reply": "¡Con todas mis fuerzas!",
       "defeat": "He perdido... ¡pero entrenaré el doble!",
-      "image": "assets/characters/lee.jpg"
+      "image": "assets/characters/lee.jpg",
+      "passive": {
+        "id": "lee",
+        "name": "Esfuerzo incansable",
+        "desc": "+3 % de ataque por ronda completada, máximo 15 %."
+      }
     },
     {
       "id": "gaara",
@@ -1142,7 +1157,12 @@
       "taunt": "Durante años solo confié en mí. Ahora sé lo que significa proteger a otros.",
       "reply": "No me asusta tu arena.",
       "defeat": "Así que... esto es la derrota.",
-      "image": "assets/characters/gaara.jpg"
+      "image": "assets/characters/gaara.jpg",
+      "passive": {
+        "id": "gaara",
+        "name": "Defensa absoluta",
+        "desc": "12 % menos de daño de ataques."
+      }
     },
     {
       "id": "kakashi",
@@ -1170,7 +1190,12 @@
       "taunt": "Mi ojo ha visto demasiadas batallas. Veamos qué puedes enseñarme hoy.",
       "reply": "Entonces te mostraré una que no conoces.",
       "defeat": "Vaya... has aprendido más rápido que yo.",
-      "image": "assets/characters/kakashi.jpg"
+      "image": "assets/characters/kakashi.jpg",
+      "passive": {
+        "id": "kakashi",
+        "name": "Ninja copia",
+        "desc": "10 % menos de coste de chakra."
+      }
     },
     {
       "id": "itachi",
@@ -1198,7 +1223,12 @@
       "taunt": "A veces los ojos muestran exactamente lo que alguien quiere que veas.",
       "reply": "No caeré en tus ilusiones.",
       "defeat": "Ya veo... Mereces ese poder.",
-      "image": "assets/characters/itachi.jpg"
+      "image": "assets/characters/itachi.jpg",
+      "passive": {
+        "id": "itachi",
+        "name": "Genjutsu",
+        "desc": "10 % de aturdir al acertar un ataque."
+      }
     },
     {
       "id": "tsunade",
@@ -1226,7 +1256,12 @@
       "taunt": "He salvado muchas vidas con estas manos. También sé lo que pueden destruir.",
       "reply": "Pues yo no pienso apartarme.",
       "defeat": "Hmpf... Has apostado bien.",
-      "image": "assets/characters/tsunade.jpg"
+      "image": "assets/characters/tsunade.jpg",
+      "passive": {
+        "id": "tsunade",
+        "name": "Regeneración",
+        "desc": "Recupera 3 % de vida por ronda."
+      }
     },
     {
       "id": "jiraiya",
@@ -1254,7 +1289,12 @@
       "taunt": "He viajado por muchas tierras buscando a quien cambiará el mundo. ¿Serás tú?",
       "reply": "Ermitaño o no, no me detendrás.",
       "defeat": "Jajaja... ¡Me has dejado sin palabras!",
-      "image": "assets/characters/jiraiya.jpg"
+      "image": "assets/characters/jiraiya.jpg",
+      "passive": {
+        "id": "jiraiya",
+        "name": "Energía natural",
+        "desc": "3 puntos extra de chakra por ronda."
+      }
     }
   ],
   "story": {
@@ -1332,7 +1372,12 @@
       ],
       "taunt": "El poder decide el destino de los shinobi.",
       "defeat": "Interesante… Quizá esta era todavía tenga algo que ofrecer.",
-      "rank": 5
+      "rank": 5,
+      "passive": {
+        "id": "madara",
+        "name": "Orgullo Uchiha",
+        "desc": "+12 % de ataque con menos del 50 % de vida."
+      }
     },
     {
       "id": "obito",
@@ -1359,7 +1404,12 @@
         "ulti_obito"
       ],
       "taunt": "Este mundo no es más que una ilusión.",
-      "defeat": "Quizá todavía exista un camino de regreso."
+      "defeat": "Quizá todavía exista un camino de regreso.",
+      "passive": {
+        "id": "obito",
+        "name": "Kamui",
+        "desc": "12 % de esquiva adicional."
+      }
     },
     {
       "id": "orochimaru",
@@ -1386,7 +1436,12 @@
         "ulti_orochimaru"
       ],
       "taunt": "La vida humana es demasiado breve para aprender todos sus secretos.",
-      "defeat": "Fascinante… aún queda mucho por aprender."
+      "defeat": "Fascinante… aún queda mucho por aprender.",
+      "passive": {
+        "id": "orochimaru",
+        "name": "Inmortalidad",
+        "desc": "Sobrevive una vez por combate a daño letal con 10 % de vida."
+      }
     },
     {
       "id": "pain",
@@ -1413,7 +1468,12 @@
         "ulti_pain"
       ],
       "taunt": "Quien no conoce el dolor jamás comprenderá la paz.",
-      "defeat": "Tu respuesta a este odio merece ser escuchada."
+      "defeat": "Tu respuesta a este odio merece ser escuchada.",
+      "passive": {
+        "id": "pain",
+        "name": "Rinnegan",
+        "desc": "Ignora 15 % de defensa enemiga."
+      }
     },
     {
       "id": "minato",
@@ -1440,7 +1500,12 @@
         "ulti_minato"
       ],
       "taunt": "Un combate puede decidirse en un instante.",
-      "defeat": "Has superado incluso mi velocidad. Protege aquello que amas."
+      "defeat": "Has superado incluso mi velocidad. Protege aquello que amas.",
+      "passive": {
+        "id": "minato",
+        "name": "Relámpago amarillo",
+        "desc": "15 % de esquiva adicional."
+      }
     },
     {
       "id": "hashirama",
@@ -1467,7 +1532,12 @@
         "ulti_hashirama"
       ],
       "taunt": "No quiero que los niños vuelvan a morir en guerras.",
-      "defeat": "Hasta un bosque necesita raíces fuertes."
+      "defeat": "Hasta un bosque necesita raíces fuertes.",
+      "passive": {
+        "id": "hashirama",
+        "name": "Células Senju",
+        "desc": "Recupera 4 % de vida por ronda."
+      }
     },
     {
       "id": "gai",
@@ -1494,7 +1564,12 @@
         "ulti_gai"
       ],
       "taunt": "¡La juventud arde incluso cuando todo parece perdido!",
-      "defeat": "¡El esfuerzo nunca habrá sido en vano!"
+      "defeat": "¡El esfuerzo nunca habrá sido en vano!",
+      "passive": {
+        "id": "gai",
+        "name": "Poder de la juventud",
+        "desc": "+20 % de ataque con menos del 25 % de vida."
+      }
     },
     {
       "id": "kaguya",
@@ -1521,7 +1596,12 @@
         "ulti_kaguya"
       ],
       "taunt": "Todo el chakra me pertenece.",
-      "defeat": "¿Por qué mis hijos vuelven a oponerse a mí?"
+      "defeat": "¿Por qué mis hijos vuelven a oponerse a mí?",
+      "passive": {
+        "id": "kaguya",
+        "name": "Origen del chakra",
+        "desc": "15 % más de carga de ulti."
+      }
     }
   ],
   "bosses": [
@@ -1555,7 +1635,12 @@
       "intro": [
         "¿Campeón? Qué título tan insignificante…",
         "Muéstrame si eres capaz de hacerme bailar."
-      ]
+      ],
+      "passive": {
+        "id": "madara",
+        "name": "Orgullo Uchiha",
+        "desc": "+12 % de ataque con menos del 50 % de vida."
+      }
     },
     {
       "id": "secret",
@@ -1589,7 +1674,12 @@
       "intro": [
         "Este mundo no es más que una ilusión.",
         "En un mundo de sueños, nadie tendría que perder a quien ama."
-      ]
+      ],
+      "passive": {
+        "id": "obito",
+        "name": "Kamui",
+        "desc": "12 % de esquiva adicional."
+      }
     },
     {
       "id": "secret",
@@ -1623,7 +1713,12 @@
       "intro": [
         "La vida humana es demasiado breve para aprender todos sus secretos.",
         "Veamos qué puedo descubrir de tu cuerpo."
-      ]
+      ],
+      "passive": {
+        "id": "orochimaru",
+        "name": "Inmortalidad",
+        "desc": "Sobrevive una vez por combate a daño letal con 10 % de vida."
+      }
     },
     {
       "id": "secret",
@@ -1657,7 +1752,12 @@
       "intro": [
         "Quien no conoce el dolor jamás comprenderá la paz.",
         "Este mundo necesita conocer el sufrimiento."
-      ]
+      ],
+      "passive": {
+        "id": "pain",
+        "name": "Rinnegan",
+        "desc": "Ignora 15 % de defensa enemiga."
+      }
     },
     {
       "id": "secret",
@@ -1691,7 +1791,12 @@
       "intro": [
         "Un combate puede decidirse en un instante.",
         "No pierdas de vista las marcas que dejo atrás."
-      ]
+      ],
+      "passive": {
+        "id": "minato",
+        "name": "Relámpago amarillo",
+        "desc": "15 % de esquiva adicional."
+      }
     },
     {
       "id": "secret",
@@ -1725,7 +1830,12 @@
       "intro": [
         "No quiero que los niños vuelvan a morir en guerras.",
         "Veamos si tu voluntad puede sostener la paz."
-      ]
+      ],
+      "passive": {
+        "id": "hashirama",
+        "name": "Células Senju",
+        "desc": "Recupera 4 % de vida por ronda."
+      }
     },
     {
       "id": "secret",
@@ -1759,7 +1869,12 @@
       "intro": [
         "¡La juventud arde incluso cuando todo parece perdido!",
         "¡Muéstrame hasta dónde llega tu esfuerzo!"
-      ]
+      ],
+      "passive": {
+        "id": "gai",
+        "name": "Poder de la juventud",
+        "desc": "+20 % de ataque con menos del 25 % de vida."
+      }
     },
     {
       "id": "secret",
@@ -1793,7 +1908,12 @@
       "intro": [
         "Todo el chakra me pertenece.",
         "No permitiré que me arrebates mi poder."
-      ]
+      ],
+      "passive": {
+        "id": "kaguya",
+        "name": "Origen del chakra",
+        "desc": "15 % más de carga de ulti."
+      }
     }
   ]
 }

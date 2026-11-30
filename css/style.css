@@ -177,3 +177,21 @@ button{font:inherit;color:inherit;cursor:pointer}
 #game{text-shadow:0 2px 5px #0009}
 .primary.secondary,.reset-progress{background:#151b29d9}
 #screen-menu h1{ text-shadow:0 3px 12px #000; }
+
+.passive-info,.battle-passive { color: #f4cb83; font-size: .78rem; line-height: 1.3; }
+.battle-passive { display:block; margin-bottom: 4px; }
+
+/* Enciclopedia Shinobi */
+#screen-codex{justify-content:flex-start;padding:64px 0 24px;min-height:90vh}
+#codex-search{width:min(100%,420px);box-sizing:border-box;padding:12px;border:1px solid #aa794a;border-radius:8px;background:#171d29;color:#fff;font:inherit}
+#codex-roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;width:100%}
+.codex-card{background:#1b2232ee;color:#fff;border:1px solid #73573d;border-radius:10px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:8px;min-height:110px;justify-content:center}
+.codex-card .portrait,.codex-header .portrait{width:76px;height:76px;border-radius:12px;overflow:hidden;flex-shrink:0}
+.codex-card .portrait img,.codex-header .portrait img{width:100%;height:100%;object-fit:cover}
+.codex-locked{opacity:.65;color:#bbb}
+#codex-detail{width:100%;box-sizing:border-box;background:#151c2aef;border:1px solid #a87a46;border-radius:14px;padding:18px;text-align:left;scroll-margin-top:16px}
+.codex-header{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.codex-passive{background:#233248;border-left:3px solid #80b4e8;padding:12px;margin:16px 0;border-radius:6px}
+.codex-skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px;margin:10px 0 18px}
+.codex-skill{background:#242d3e;border:1px solid #485267;border-radius:8px;padding:12px;overflow-wrap:anywhere}
+.codex-skill h4,.codex-passive h3{margin:0 0 8px}.codex-skill p{margin:8px 0}.codex-skill small,.codex-note{color:#d2d8e4}.codex-ultimate{border-color:#e4b85e;background:#403322}.codex-ultimate h4{color:#ffe0a0}

@@ -4,6 +4,8 @@ import { Skill } from './Skill.js';
 export class Fighter {
   constructor(data, skills, hpScale = 1) {
     this.data = data;
+    this.passive = data.passive || {};
+    this.passiveId = this.passive.id;
     this.name = data.name;
     this.symbol = data.symbol;
     this.image = data.image;
@@ -27,8 +29,8 @@ export class Fighter {
     this.resetUltimate();
   }
 
-  resetUltimate() { this.ultimate = 0; this.ultimateUsed = false; }
-  gainUltimate(n) { if (!this.ultimateUsed) this.ultimate = Math.min(100, this.ultimate + n * (this.ultimateRate || 1)); }
+  resetUltimate() { this.ultimate = 0; this.ultimateUsed = false; this.passiveTurns = 0; this.revived = false; }
+  gainUltimate(n) { if (!this.ultimateUsed) this.ultimate = Math.min(100, this.ultimate + n * (this.ultimateRate || 1) * (this.passiveId === "kaguya" ? 1.15 : 1)); }
 
   clearStatus() {
     this.buffs = [];
@@ -42,11 +44,20 @@ export class Fighter {
 
   stat(name) {
     const bonus = this.buffs.filter((b) => b.stat === name).reduce((sum, b) => sum + b.amount, 0);
-    return this.base[name] * (1 + bonus);
+    let extra = 0;
+    if (name === 'attack') {
+      const ratio = this.hp / this.maxHp;
+      if (this.passiveId === 'naruto' && ratio < .30) extra = .15;
+      if (this.passiveId === 'madara' && ratio < .50) extra = .12;
+      if (this.passiveId === 'gai' && ratio < .25) extra = .20;
+      if (this.passiveId === 'lee') extra = Math.min(.15, this.passiveTurns * .03);
+    }
+    return this.base[name] * (1 + bonus) * (1 + extra);
   }
 
-  canUse(skill) { return !!skill && this.chakra >= skill.cost && (!skill.ultimate || (!this.ultimateUsed && this.ultimate >= 100)); }
-  takeDamage(amount) { this.hp = Math.max(0, this.hp - amount); this.gainUltimate(Math.min(20, Math.ceil(amount / 4))); }
+  skillCost(skill) { return this.passiveId === "kakashi" ? Math.round(skill.cost * .9) : skill.cost; }
+  canUse(skill) { return !!skill && this.chakra >= this.skillCost(skill) && (!skill.ultimate || (!this.ultimateUsed && this.ultimate >= 100)); }
+  takeDamage(amount) { this.hp = Math.max(0, this.hp - amount); if (!this.hp && this.passiveId === "orochimaru" && !this.revived) { this.revived = true; this.hp = Math.max(1, Math.round(this.maxHp * .1)); } this.gainUltimate(Math.min(20, Math.ceil(amount / 4))); }
   heal(amount) { this.hp = Math.min(this.maxHp, this.hp + amount); }
   gainChakra(amount) { this.chakra = Math.min(this.maxChakra, this.chakra + amount); }
   addBuff(stat, amount, turns) { this.buffs.push({ stat, amount, turns }); }

@@ -1,3 +1,4 @@
+import { Codex } from './Codex.js';
 import { SurvivalShop } from './SurvivalShop.js';
 import { Achievements } from './Achievements.js';
 import { Fighter } from './Fighter.js';
@@ -34,6 +35,9 @@ export class Game {
     this.data = await this.loadJson('./data/game.json');
     this.story = new StoryManager(this, await this.loadJson('./data/story.json'));
     this.achievements = new Achievements(this, this.story.stories);
+    this.codex = new Codex(this);
+    this.on('btn-codex', () => { this.codex.open(); this.ui.show('codex'); document.getElementById('btn-menu').hidden = true; });
+    this.on('btn-codex-back', () => this.returnMenu(false));
     this.on('btn-scrolls', () => { this.achievements.render(); this.ui.show('scrolls'); });
     this.on('btn-scroll-back', () => this.returnMenu(false));
     this.on('btn-survival', () => this.openRoster('survival'));

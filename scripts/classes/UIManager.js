@@ -29,6 +29,7 @@ export class UIManager {
       card.style.setProperty('--i', index);
       card.innerHTML = `<div class="portrait"></div><h3>${c.name}</h3>
         ${getSubtitle(c) ? `<p class="story-title">📖 ${getSubtitle(c)}</p>` : ''}
+        ${c.passive ? `<p class="passive-info"><strong>Pasiva: ${c.passive.name}</strong><br>${c.passive.desc}</p>` : ""}
         <p>Vida ${c.stats.hp} · Ataque ${c.stats.attack}<br>Defensa ${c.stats.defense} · Velocidad ${c.stats.speed}</p>`;
       this.renderPortrait(card.querySelector('.portrait'), c);
       card.addEventListener('click', () => onPick(c));
@@ -96,6 +97,11 @@ export class UIManager {
     this.showBanner(banner);
     [['player', player], ['enemy', enemy]].forEach(([side, fighter]) => {
       this.$(`${side}-name`).textContent = fighter.name;
+      const info = this.$(`${side}-name`);
+      let passive = info.parentElement.querySelector('.battle-passive');
+      if (!passive) { passive = document.createElement('small'); passive.className = 'battle-passive'; info.after(passive); }
+      passive.textContent = fighter.passive.name || '';
+      passive.title = fighter.passive.desc || '';
       this.renderPortrait(this.$(`${side}-portrait`), fighter);
       this.$(`${side}-panel`).classList.remove('faint');
       this.flash(this.$(`${side}-panel`), 'enter', 900);
@@ -126,9 +132,10 @@ export class UIManager {
     skills.forEach((skill, i) => {
       const button = document.createElement('button');
       button.className = 'skill';
-      button.disabled = chakra < skill.cost || (skill.ultimate && (!fighter || !fighter.canUse(skill)));
+      const cost = fighter ? fighter.skillCost(skill) : skill.cost;
+      button.disabled = fighter ? !fighter.canUse(skill) : chakra < cost || skill.ultimate;
       if (skill.ultimate) button.classList.add('ultimate-skill');
-      button.innerHTML = `<strong>${i + 1}. ${skill.name}</strong><small>${skill.cost ? `${skill.cost} chakra` : 'Gratis'} · ${skill.desc}</small>`;
+      button.innerHTML = `<strong>${i + 1}. ${skill.name}</strong><small>${cost ? `${cost} chakra` : 'Gratis'} · ${skill.desc}</small>`;
       button.addEventListener('click', () => onChoose(skill));
       holder.appendChild(button);
     });
@@ -245,6 +252,7 @@ export class UIManager {
 
   describe(e) {
     switch (e.type) {
+      case 'passive': return `${e.name} · ${e.passiveName}: ${e.detail}.`;
       case 'ultimate': return `${e.name}: ${e.skill.quote} ¡${e.skill.name}!`;
       case 'charge': return '???: Contempla el abismo. (Ataque devastador el próximo turno: usa Defensa).';
       case 'exposed': return 'La figura queda vulnerable durante el próximo turno. ¡Ataca ahora!';
