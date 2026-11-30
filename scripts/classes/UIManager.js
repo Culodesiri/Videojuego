@@ -78,7 +78,7 @@ export class UIManager {
 
   nextScene() {
     if (!this.sceneBag.length) {
-      this.sceneBag = ['forest','valley','ruins','desert','snow','rain','coast'];
+      this.sceneBag = ['forest', 'valley', 'ruins', 'desert', 'snow', 'rain', 'coast'];
       for (let i = this.sceneBag.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [this.sceneBag[i], this.sceneBag[j]] = [this.sceneBag[j], this.sceneBag[i]];

@@ -28,7 +28,7 @@ export class Game {
     this.runToken = 0;
     this.bossTimers = [];
     this.unlocked = new Set();
-    try { for (const id of ["madara", "obito", "orochimaru", "pain", "minato", "hashirama", "gai", "kaguya"]) if (localStorage.getItem(`shinobi.${id}Unlocked`) === "true") this.unlocked.add(id); } catch {}
+    try { for (const id of ["madara", "obito", "orochimaru", "pain", "minato", "hashirama", "gai", "kaguya"]) if (localStorage.getItem(`shinobi.${id}Unlocked`) === "true") this.unlocked.add(id); } catch { }
   }
 
   async init() {
@@ -154,7 +154,7 @@ export class Game {
     const rival = pool[Math.floor(Math.random() * pool.length)];
     this.lastSurvival = rival.id;
     const growth = 1 + (round - 1) * 0.025;
-    const opponent = {...rival, stats: {...rival.stats, attack: rival.stats.attack * growth * (elite ? 1.12 : 1), defense: rival.stats.defense * (1 + (round - 1) * .008) * (elite ? 1.06 : 1), chakra: rival.stats.chakra + (elite ? 15 : 0)}};
+    const opponent = { ...rival, stats: { ...rival.stats, attack: rival.stats.attack * growth * (elite ? 1.12 : 1), defense: rival.stats.defense * (1 + (round - 1) * .008) * (elite ? 1.06 : 1), chakra: rival.stats.chakra + (elite ? 15 : 0) } };
     this.beginBattle(opponent, (0.72 + (round - 1) * .035) * (elite ? 1.30 : 1), `Supervivencia · Ronda ${round}${elite ? ' · JEFE' : ''}`, elite ? '¡JEFE DE SUPERVIVENCIA!' : `¡Ronda ${round}!`, winner => {
       if (winner === 'enemy') {
         this.audio.play('lose');
@@ -246,7 +246,7 @@ export class Game {
             const firstUnlock = !this.unlocked.has(boss.unlockId);
             this.unlocked.add(boss.unlockId);
             this.achievements.add("bosses", boss.unlockId); this.achievements.s.champions++; this.achievements.update();
-            try { localStorage.setItem(`shinobi.${boss.unlockId}Unlocked`, 'true'); } catch {}
+            try { localStorage.setItem(`shinobi.${boss.unlockId}Unlocked`, 'true'); } catch { }
             this.playDialogue([{ speaker: boss.name, text: boss.defeat }, { speaker: 'Narrador', text: 'Esta vez, el torneo ha terminado.' }, ...(firstUnlock ? [{ speaker: '¡Personaje desbloqueado!', text: `${boss.name} ya está disponible en el torneo y en el modo historia.` }] : [])], () => this.ui.showResult(true, this.stats, this.player.name));
           }
         });
@@ -280,7 +280,7 @@ export class Game {
     const token = this.runToken;
     this.busy = true;
     this.audio.play('click');
-    this.ui.renderSkills(this.player.skills, -1, () => {});
+    this.ui.renderSkills(this.player.skills, -1, () => { });
     const { events, winner } = this.battle.executeRound(skill);
     await this.ui.playEvents(events, this.audio);
     if (token !== this.runToken) return;
