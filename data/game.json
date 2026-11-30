@@ -350,6 +350,685 @@
       "type": "heal",
       "power": 40,
       "cost": 32
+    },
+    "shadowstrike": {
+      "name": "Golpe desconocido",
+      "type": "damage",
+      "power": 15,
+      "acc": 95
+    },
+    "shadowflame": {
+      "name": "Llamas del abismo",
+      "type": "damage",
+      "power": 21,
+      "cost": 22,
+      "acc": 90,
+      "fx": "🔥"
+    },
+    "shadowimpact": {
+      "name": "Poder ancestral",
+      "type": "damage",
+      "power": 48,
+      "cost": 0,
+      "acc": 100,
+      "fx": "💥"
+    },
+    "shadowveil": {
+      "name": "Manto espectral",
+      "type": "buff",
+      "cost": 25,
+      "effect": {
+        "stat": "defense",
+        "amount": 0.25,
+        "turns": 3
+      },
+      "fx": "🌑"
+    },
+    "madaraBasic": {
+      "name": "Golpe Uchiha",
+      "desc": "Ataque básico.",
+      "type": "damage",
+      "power": 12,
+      "acc": 95
+    },
+    "madaraFire": {
+      "name": "Gran aniquilación de fuego",
+      "desc": "Llamas intensas.",
+      "type": "damage",
+      "power": 28,
+      "cost": 25,
+      "acc": 90,
+      "fx": "🔥"
+    },
+    "madaraSusanoo": {
+      "name": "Susanoo",
+      "desc": "Ataque poderoso.",
+      "type": "damage",
+      "power": 44,
+      "cost": 48,
+      "acc": 80,
+      "fx": "💥"
+    },
+    "madaraGuard": {
+      "name": "Armadura Susanoo",
+      "desc": "Defensa +25% durante 3 turnos.",
+      "type": "buff",
+      "cost": 25,
+      "effect": {
+        "kind": "buff",
+        "stat": "defense",
+        "amount": 0.25,
+        "turns": 4
+      },
+      "fx": "🛡️"
+    },
+    "obito0": {
+      "name": "Golpe dimensional",
+      "desc": "Golpe dimensional",
+      "type": "damage",
+      "power": 12,
+      "cost": 0,
+      "acc": 96,
+      "fx": "🌀"
+    },
+    "obito1": {
+      "name": "Kamui",
+      "desc": "Kamui",
+      "type": "damage",
+      "power": 27,
+      "cost": 24,
+      "acc": 90,
+      "fx": "🌀"
+    },
+    "obito2": {
+      "name": "Distorsión del espacio",
+      "desc": "Distorsión del espacio",
+      "type": "damage",
+      "power": 43,
+      "cost": 46,
+      "acc": 85,
+      "fx": "💥"
+    },
+    "obito3": {
+      "name": "Intangibilidad",
+      "desc": "Intangibilidad",
+      "type": "buff",
+      "power": 0,
+      "cost": 22,
+      "acc": 100,
+      "fx": "🌑",
+      "effect": {
+        "stat": "defense",
+        "amount": 0.3,
+        "turns": 3
+      }
+    },
+    "obitoBossCharge": {
+      "name": "Distorsión del espacio",
+      "desc": "Distorsión del espacio",
+      "type": "damage",
+      "power": 46,
+      "cost": 0,
+      "acc": 100,
+      "fx": "💥"
+    },
+    "orochimaru0": {
+      "name": "Colmillos de serpiente",
+      "desc": "Colmillos de serpiente",
+      "type": "damage",
+      "power": 13,
+      "cost": 0,
+      "acc": 95,
+      "fx": "🐍"
+    },
+    "orochimaru1": {
+      "name": "Serpientes venenosas",
+      "desc": "Serpientes venenosas",
+      "type": "damage",
+      "power": 24,
+      "cost": 23,
+      "acc": 92,
+      "fx": "🐍",
+      "effect": {
+        "kind": "burn",
+        "turns": 3,
+        "damage": 5
+      }
+    },
+    "orochimaru2": {
+      "name": "Espada Kusanagi",
+      "desc": "Espada Kusanagi",
+      "type": "damage",
+      "power": 42,
+      "cost": 45,
+      "acc": 86,
+      "fx": "⚔️"
+    },
+    "orochimaru3": {
+      "name": "Regeneración",
+      "desc": "Regeneración",
+      "type": "heal",
+      "power": 45,
+      "cost": 28,
+      "acc": 100,
+      "fx": "💚"
+    },
+    "orochimaruBossCharge": {
+      "name": "Espada Kusanagi",
+      "desc": "Espada Kusanagi",
+      "type": "damage",
+      "power": 46,
+      "cost": 0,
+      "acc": 100,
+      "fx": "⚔️"
+    },
+    "pain0": {
+      "name": "Receptor negro",
+      "desc": "Receptor negro",
+      "type": "damage",
+      "power": 12,
+      "cost": 0,
+      "acc": 96,
+      "fx": "⚫"
+    },
+    "pain1": {
+      "name": "Shinra Tensei",
+      "desc": "Shinra Tensei",
+      "type": "damage",
+      "power": 28,
+      "cost": 26,
+      "acc": 92,
+      "fx": "💥"
+    },
+    "pain2": {
+      "name": "Chibaku Tensei",
+      "desc": "Chibaku Tensei",
+      "type": "damage",
+      "power": 44,
+      "cost": 48,
+      "acc": 84,
+      "fx": "🌑"
+    },
+    "pain3": {
+      "name": "Banshō Ten’in",
+      "desc": "Banshō Ten’in",
+      "type": "damage",
+      "power": 19,
+      "cost": 22,
+      "acc": 95,
+      "fx": "🌀",
+      "effect": {
+        "kind": "stun",
+        "chance": 0.35
+      }
+    },
+    "painBossCharge": {
+      "name": "Chibaku Tensei",
+      "desc": "Chibaku Tensei",
+      "type": "damage",
+      "power": 46,
+      "cost": 0,
+      "acc": 100,
+      "fx": "🌑"
+    },
+    "minato0": {
+      "name": "Kunai marcado",
+      "desc": "Kunai marcado",
+      "type": "damage",
+      "power": 12,
+      "cost": 0,
+      "acc": 98,
+      "fx": "⚔️"
+    },
+    "minato1": {
+      "name": "Rasengan veloz",
+      "desc": "Rasengan veloz",
+      "type": "damage",
+      "power": 28,
+      "cost": 24,
+      "acc": 94,
+      "fx": "🌀"
+    },
+    "minato2": {
+      "name": "Dios del Trueno Volador",
+      "desc": "Dios del Trueno Volador",
+      "type": "damage",
+      "power": 42,
+      "cost": 46,
+      "acc": 92,
+      "fx": "⚡"
+    },
+    "minato3": {
+      "name": "Reflejos del relámpago",
+      "desc": "Reflejos del relámpago",
+      "type": "buff",
+      "power": 0,
+      "cost": 22,
+      "acc": 100,
+      "fx": "⚡",
+      "effect": {
+        "stat": "speed",
+        "amount": 0.3,
+        "turns": 3
+      }
+    },
+    "minatoBossCharge": {
+      "name": "Dios del Trueno Volador",
+      "desc": "Dios del Trueno Volador",
+      "type": "damage",
+      "power": 46,
+      "cost": 0,
+      "acc": 100,
+      "fx": "⚡"
+    },
+    "hashirama0": {
+      "name": "Puño del bosque",
+      "desc": "Técnica de Hashirama Senju",
+      "type": "damage",
+      "power": 13,
+      "cost": 0,
+      "acc": 95,
+      "fx": "👊"
+    },
+    "hashirama1": {
+      "name": "Dragón de madera",
+      "desc": "Técnica de Hashirama Senju",
+      "type": "damage",
+      "power": 32,
+      "cost": 25,
+      "acc": 90,
+      "fx": "💥"
+    },
+    "hashirama2": {
+      "name": "Bosque profundo",
+      "desc": "Técnica de Hashirama Senju",
+      "type": "damage",
+      "power": 42,
+      "cost": 42,
+      "acc": 83,
+      "fx": "✨"
+    },
+    "hashirama3": {
+      "name": "Regeneración celular",
+      "desc": "Recupera 42 de vida.",
+      "type": "heal",
+      "power": 42,
+      "cost": 24,
+      "acc": 100,
+      "fx": "🛡️"
+    },
+    "hashiramaBossCharge": {
+      "name": "Poder desatado: Bosque profundo",
+      "desc": "Ataque anunciado",
+      "type": "damage",
+      "power": 65,
+      "cost": 0,
+      "acc": 95,
+      "fx": "💥"
+    },
+    "gai0": {
+      "name": "Puño juvenil",
+      "desc": "Técnica de Might Gai",
+      "type": "damage",
+      "power": 13,
+      "cost": 0,
+      "acc": 95,
+      "fx": "👊"
+    },
+    "gai1": {
+      "name": "Hirudora",
+      "desc": "Técnica de Might Gai",
+      "type": "damage",
+      "power": 32,
+      "cost": 25,
+      "acc": 90,
+      "fx": "💥"
+    },
+    "gai2": {
+      "name": "Asa Kujaku",
+      "desc": "Técnica de Might Gai",
+      "type": "damage",
+      "power": 42,
+      "cost": 42,
+      "acc": 83,
+      "fx": "✨"
+    },
+    "gai3": {
+      "name": "Séptima puerta",
+      "desc": "Aumenta una estadística un 30% durante 3 turnos.",
+      "type": "buff",
+      "power": 0,
+      "cost": 24,
+      "acc": 100,
+      "fx": "🛡️",
+      "effect": {
+        "stat": "attack",
+        "amount": 0.3,
+        "turns": 4
+      }
+    },
+    "gaiBossCharge": {
+      "name": "Poder desatado: Asa Kujaku",
+      "desc": "Ataque anunciado",
+      "type": "damage",
+      "power": 65,
+      "cost": 0,
+      "acc": 95,
+      "fx": "💥"
+    },
+    "kaguya0": {
+      "name": "Palma de chakra",
+      "desc": "Técnica de Kaguya Ōtsutsuki",
+      "type": "damage",
+      "power": 13,
+      "cost": 0,
+      "acc": 95,
+      "fx": "👊"
+    },
+    "kaguya1": {
+      "name": "Huesos de ceniza",
+      "desc": "Técnica de Kaguya Ōtsutsuki",
+      "type": "damage",
+      "power": 32,
+      "cost": 25,
+      "acc": 90,
+      "fx": "💥"
+    },
+    "kaguya2": {
+      "name": "Puños de vacío",
+      "desc": "Técnica de Kaguya Ōtsutsuki",
+      "type": "damage",
+      "power": 42,
+      "cost": 42,
+      "acc": 83,
+      "fx": "✨"
+    },
+    "kaguya3": {
+      "name": "Cambio dimensional",
+      "desc": "Aumenta una estadística un 30% durante 3 turnos.",
+      "type": "buff",
+      "power": 0,
+      "cost": 24,
+      "acc": 100,
+      "fx": "🛡️",
+      "effect": {
+        "stat": "defense",
+        "amount": 0.3,
+        "turns": 4
+      }
+    },
+    "kaguyaBossCharge": {
+      "name": "Poder desatado: Puños de vacío",
+      "desc": "Ataque anunciado",
+      "type": "damage",
+      "power": 65,
+      "cost": 0,
+      "acc": 95,
+      "fx": "💥"
+    },
+    "ulti_naruto": {
+      "name": "Bomba Bijū Rasenshuriken",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Aunque todos me dieran la espalda, nunca renuncié a mi sueño."
+    },
+    "ulti_sasuke": {
+      "name": "Flecha de Indra",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Hay una noche que jamás olvidaré. No dejaré que nadie se interponga en mi camino."
+    },
+    "ulti_lee": {
+      "name": "Loto inverso",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "No necesito dominar el ninjutsu para demostrar que puedo convertirme en un gran ninja."
+    },
+    "ulti_gaara": {
+      "name": "Gran mausoleo de arena",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Durante años solo confié en mí. Ahora sé lo que significa proteger a otros."
+    },
+    "ulti_kakashi": {
+      "name": "Kamui Raikiri",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Mi ojo ha visto demasiadas batallas. Veamos qué puedes enseñarme hoy."
+    },
+    "ulti_itachi": {
+      "name": "Espada de Totsuka",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "A veces los ojos muestran exactamente lo que alguien quiere que veas."
+    },
+    "ulti_tsunade": {
+      "name": "Fuerza de los cien sellos",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "He salvado muchas vidas con estas manos. También sé lo que pueden destruir."
+    },
+    "ulti_jiraiya": {
+      "name": "Arte sabio: Goemon",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "He viajado por muchas tierras buscando a quien cambiará el mundo. ¿Serás tú?"
+    },
+    "ulti_madara": {
+      "name": "Tengai Shinsei",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "El poder decide el destino de los shinobi."
+    },
+    "ulti_obito": {
+      "name": "Kamui: ruptura dimensional",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Este mundo no es más que una ilusión."
+    },
+    "ulti_orochimaru": {
+      "name": "Yamata no Orochi",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "La vida humana es demasiado breve para aprender todos sus secretos."
+    },
+    "ulti_pain": {
+      "name": "Chibaku Tensei",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Quien no conoce el dolor jamás comprenderá la paz."
+    },
+    "ulti_minato": {
+      "name": "Rasengan del dios del trueno",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Un combate puede decidirse en un instante."
+    },
+    "ulti_hashirama": {
+      "name": "Arte sabio: Mil manos verdaderas",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "No quiero que los niños vuelvan a morir en guerras."
+    },
+    "ulti_gai": {
+      "name": "Gai nocturno",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "¡La juventud arde incluso cuando todo parece perdido!"
+    },
+    "ulti_kaguya": {
+      "name": "Esfera expansiva de la verdad",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 62,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Todo el chakra me pertenece."
+    },
+    "ulti_madara_boss": {
+      "name": "Tengai Shinsei",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 78,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "¡Contempla mi verdadero poder!"
+    },
+    "ulti_obito_boss": {
+      "name": "Kamui: ruptura dimensional",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 78,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Este mundo no es más que una ilusión."
+    },
+    "ulti_orochimaru_boss": {
+      "name": "Yamata no Orochi",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 78,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "La vida humana es demasiado breve para aprender todos sus secretos."
+    },
+    "ulti_pain_boss": {
+      "name": "Chibaku Tensei",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 78,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Quien no conoce el dolor jamás comprenderá la paz."
+    },
+    "ulti_minato_boss": {
+      "name": "Rasengan del dios del trueno",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 78,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Un combate puede decidirse en un instante."
+    },
+    "ulti_hashirama_boss": {
+      "name": "Arte sabio: Mil manos verdaderas",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 78,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "No quiero que los niños vuelvan a morir en guerras."
+    },
+    "ulti_gai_boss": {
+      "name": "Gai nocturno",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 78,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "¡La juventud arde incluso cuando todo parece perdido!"
+    },
+    "ulti_kaguya_boss": {
+      "name": "Esfera expansiva de la verdad",
+      "desc": "Una vez por combate. Requiere 100% de energía.",
+      "type": "damage",
+      "power": 78,
+      "cost": 0,
+      "acc": 100,
+      "ultimate": true,
+      "fx": "🌟",
+      "quote": "Todo el chakra me pertenece."
     }
   },
   "characters": [
@@ -373,9 +1052,10 @@
         "combo",
         "rasengan",
         "rasenshuriken",
-        "sage"
+        "sage",
+        "ulti_naruto"
       ],
-      "taunt": "¡Voy a ser el mejor shinobi, dattebayo! ¡Prepárate!",
+      "taunt": "Aunque todos me dieran la espalda, nunca renuncié a mi sueño.",
       "reply": "No pienso rendirme. ¡Aquí estoy!",
       "defeat": "Tsk... ¡Esto no ha terminado, dattebayo!",
       "image": "assets/characters/naruto.jpg"
@@ -400,9 +1080,10 @@
         "katana",
         "fireball",
         "chidori",
-        "sharingan"
+        "sharingan",
+        "ulti_sasuke"
       ],
-      "taunt": "No eres rival para mí. Ríndete ahora.",
+      "taunt": "Hay una noche que jamás olvidaré. No dejaré que nadie se interponga en mi camino.",
       "reply": "Veremos quién se arrepiente.",
       "defeat": "Imposible... ¿Cómo he perdido?",
       "image": "assets/characters/sasuke.jpg"
@@ -427,9 +1108,10 @@
         "kick",
         "senpu",
         "lotus",
-        "gate"
+        "gate",
+        "ulti_lee"
       ],
-      "taunt": "¡El trabajo duro supera al talento! ¡Pelea conmigo!",
+      "taunt": "No necesito dominar el ninjutsu para demostrar que puedo convertirme en un gran ninja.",
       "reply": "¡Con todas mis fuerzas!",
       "defeat": "He perdido... ¡pero entrenaré el doble!",
       "image": "assets/characters/lee.jpg"
@@ -454,9 +1136,10 @@
         "sandfist",
         "sandcoffin",
         "sandfuneral",
-        "sandarmor"
+        "sandarmor",
+        "ulti_gaara"
       ],
-      "taunt": "Tu chakra huele a miedo. La arena ya te rodea.",
+      "taunt": "Durante años solo confié en mí. Ahora sé lo que significa proteger a otros.",
       "reply": "No me asusta tu arena.",
       "defeat": "Así que... esto es la derrota.",
       "image": "assets/characters/gaara.jpg"
@@ -481,9 +1164,10 @@
         "kunai",
         "waterdragon",
         "raikiri",
-        "copy"
+        "copy",
+        "ulti_kakashi"
       ],
-      "taunt": "He copiado mil técnicas. Enséñame la tuya.",
+      "taunt": "Mi ojo ha visto demasiadas batallas. Veamos qué puedes enseñarme hoy.",
       "reply": "Entonces te mostraré una que no conoces.",
       "defeat": "Vaya... has aprendido más rápido que yo.",
       "image": "assets/characters/kakashi.jpg"
@@ -508,9 +1192,10 @@
         "shuriken",
         "amaterasu",
         "tsukuyomi",
-        "susanoo"
+        "susanoo",
+        "ulti_itachi"
       ],
-      "taunt": "Cada combate es una ilusión de la que se despierta. Veamos la tuya.",
+      "taunt": "A veces los ojos muestran exactamente lo que alguien quiere que veas.",
       "reply": "No caeré en tus ilusiones.",
       "defeat": "Ya veo... Mereces ese poder.",
       "image": "assets/characters/itachi.jpg"
@@ -535,9 +1220,10 @@
         "punch",
         "quake",
         "seismic",
-        "mystic"
+        "mystic",
+        "ulti_tsunade"
       ],
-      "taunt": "Cuidado, chaval: mi puño rompe montañas.",
+      "taunt": "He salvado muchas vidas con estas manos. También sé lo que pueden destruir.",
       "reply": "Pues yo no pienso apartarme.",
       "defeat": "Hmpf... Has apostado bien.",
       "image": "assets/characters/tsunade.jpg"
@@ -562,9 +1248,10 @@
         "toadpunch",
         "toadoil",
         "bigball",
-        "needlehair"
+        "needlehair",
+        "ulti_jiraiya"
       ],
-      "taunt": "¡Soy el gran ermitaño sapo! ¡Con calma, muchacho!",
+      "taunt": "He viajado por muchas tierras buscando a quien cambiará el mundo. ¿Serás tú?",
       "reply": "Ermitaño o no, no me detendrás.",
       "defeat": "Jajaja... ¡Me has dejado sin palabras!",
       "image": "assets/characters/jiraiya.jpg"
@@ -581,7 +1268,7 @@
     "intro": [
       {
         "speaker": "Narrador",
-        "text": "El Torneo de las Aldeas ha comenzado. Cuatro shinobi, un solo campeón."
+        "text": "El Torneo de las Aldeas ha comenzado. Cinco rivales desconocidos, un solo campeón."
       },
       {
         "speaker": "Narrador",
@@ -618,5 +1305,495 @@
         "text": "El torneo termina para ti, pero todo shinobi se levanta más fuerte. ¡Inténtalo de nuevo!"
       }
     ]
-  }
+  },
+  "unlockables": [
+    {
+      "id": "madara",
+      "name": "Madara Uchiha",
+      "symbol": "?",
+      "image": "assets/characters/madara.webp",
+      "colors": [
+        "#210d23",
+        "#080810"
+      ],
+      "stats": {
+        "hp": 310,
+        "chakra": 105,
+        "attack": 12,
+        "defense": 10,
+        "speed": 9
+      },
+      "skills": [
+        "madaraBasic",
+        "madaraFire",
+        "madaraSusanoo",
+        "madaraGuard",
+        "ulti_madara"
+      ],
+      "taunt": "El poder decide el destino de los shinobi.",
+      "defeat": "Interesante… Quizá esta era todavía tenga algo que ofrecer.",
+      "rank": 5
+    },
+    {
+      "id": "obito",
+      "name": "Obito Uchiha",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/obito.webp",
+      "colors": [
+        "#443344",
+        "#141422"
+      ],
+      "stats": {
+        "hp": 300,
+        "chakra": 105,
+        "attack": 12,
+        "defense": 9,
+        "speed": 11
+      },
+      "skills": [
+        "obito0",
+        "obito1",
+        "obito2",
+        "obito3",
+        "ulti_obito"
+      ],
+      "taunt": "Este mundo no es más que una ilusión.",
+      "defeat": "Quizá todavía exista un camino de regreso."
+    },
+    {
+      "id": "orochimaru",
+      "name": "Orochimaru",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/orochimaru.webp",
+      "colors": [
+        "#443344",
+        "#141422"
+      ],
+      "stats": {
+        "hp": 315,
+        "chakra": 110,
+        "attack": 11,
+        "defense": 10,
+        "speed": 8
+      },
+      "skills": [
+        "orochimaru0",
+        "orochimaru1",
+        "orochimaru2",
+        "orochimaru3",
+        "ulti_orochimaru"
+      ],
+      "taunt": "La vida humana es demasiado breve para aprender todos sus secretos.",
+      "defeat": "Fascinante… aún queda mucho por aprender."
+    },
+    {
+      "id": "pain",
+      "name": "Pain",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/pain.webp",
+      "colors": [
+        "#443344",
+        "#141422"
+      ],
+      "stats": {
+        "hp": 305,
+        "chakra": 115,
+        "attack": 12,
+        "defense": 9,
+        "speed": 8
+      },
+      "skills": [
+        "pain0",
+        "pain1",
+        "pain2",
+        "pain3",
+        "ulti_pain"
+      ],
+      "taunt": "Quien no conoce el dolor jamás comprenderá la paz.",
+      "defeat": "Tu respuesta a este odio merece ser escuchada."
+    },
+    {
+      "id": "minato",
+      "name": "Minato Namikaze",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/minato.webp",
+      "colors": [
+        "#443344",
+        "#141422"
+      ],
+      "stats": {
+        "hp": 290,
+        "chakra": 105,
+        "attack": 12,
+        "defense": 9,
+        "speed": 14
+      },
+      "skills": [
+        "minato0",
+        "minato1",
+        "minato2",
+        "minato3",
+        "ulti_minato"
+      ],
+      "taunt": "Un combate puede decidirse en un instante.",
+      "defeat": "Has superado incluso mi velocidad. Protege aquello que amas."
+    },
+    {
+      "id": "hashirama",
+      "name": "Hashirama Senju",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/hashirama.webp",
+      "colors": [
+        "#52615a",
+        "#171b25"
+      ],
+      "stats": {
+        "hp": 320,
+        "chakra": 110,
+        "attack": 11,
+        "defense": 11,
+        "speed": 8
+      },
+      "skills": [
+        "hashirama0",
+        "hashirama1",
+        "hashirama2",
+        "hashirama3",
+        "ulti_hashirama"
+      ],
+      "taunt": "No quiero que los niños vuelvan a morir en guerras.",
+      "defeat": "Hasta un bosque necesita raíces fuertes."
+    },
+    {
+      "id": "gai",
+      "name": "Might Gai",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/gai.webp",
+      "colors": [
+        "#52615a",
+        "#171b25"
+      ],
+      "stats": {
+        "hp": 305,
+        "chakra": 95,
+        "attack": 12,
+        "defense": 9,
+        "speed": 13
+      },
+      "skills": [
+        "gai0",
+        "gai1",
+        "gai2",
+        "gai3",
+        "ulti_gai"
+      ],
+      "taunt": "¡La juventud arde incluso cuando todo parece perdido!",
+      "defeat": "¡El esfuerzo nunca habrá sido en vano!"
+    },
+    {
+      "id": "kaguya",
+      "name": "Kaguya Ōtsutsuki",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/kaguya.jpg",
+      "colors": [
+        "#52615a",
+        "#171b25"
+      ],
+      "stats": {
+        "hp": 300,
+        "chakra": 115,
+        "attack": 12,
+        "defense": 10,
+        "speed": 8
+      },
+      "skills": [
+        "kaguya0",
+        "kaguya1",
+        "kaguya2",
+        "kaguya3",
+        "ulti_kaguya"
+      ],
+      "taunt": "Todo el chakra me pertenece.",
+      "defeat": "¿Por qué mis hijos vuelven a oponerse a mí?"
+    }
+  ],
+  "bosses": [
+    {
+      "id": "secret",
+      "name": "Madara Uchiha",
+      "symbol": "?",
+      "image": "assets/characters/madara.webp",
+      "colors": [
+        "#210d23",
+        "#080810"
+      ],
+      "stats": {
+        "hp": 450,
+        "chakra": 140,
+        "attack": 13,
+        "defense": 10,
+        "speed": 9
+      },
+      "skills": [
+        "shadowstrike",
+        "shadowflame",
+        "shadowimpact",
+        "shadowveil",
+        "ulti_madara_boss"
+      ],
+      "taunt": "",
+      "defeat": "Interesante… Quizá esta era todavía tenga algo que ofrecer.",
+      "unlockId": "madara",
+      "chargedSkill": "shadowimpact",
+      "intro": [
+        "¿Campeón? Qué título tan insignificante…",
+        "Muéstrame si eres capaz de hacerme bailar."
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Obito Uchiha",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/obito.webp",
+      "colors": [
+        "#443344",
+        "#141422"
+      ],
+      "stats": {
+        "hp": 420,
+        "chakra": 135,
+        "attack": 13,
+        "defense": 10,
+        "speed": 11
+      },
+      "skills": [
+        "obito0",
+        "obito1",
+        "obito2",
+        "obito3",
+        "obitoBossCharge",
+        "ulti_obito_boss"
+      ],
+      "taunt": "Este mundo no es más que una ilusión.",
+      "defeat": "Quizá todavía exista un camino de regreso.",
+      "unlockId": "obito",
+      "chargedSkill": "obitoBossCharge",
+      "intro": [
+        "Este mundo no es más que una ilusión.",
+        "En un mundo de sueños, nadie tendría que perder a quien ama."
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Orochimaru",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/orochimaru.webp",
+      "colors": [
+        "#443344",
+        "#141422"
+      ],
+      "stats": {
+        "hp": 440,
+        "chakra": 145,
+        "attack": 13,
+        "defense": 10,
+        "speed": 9
+      },
+      "skills": [
+        "orochimaru0",
+        "orochimaru1",
+        "orochimaru2",
+        "orochimaru3",
+        "orochimaruBossCharge",
+        "ulti_orochimaru_boss"
+      ],
+      "taunt": "La vida humana es demasiado breve para aprender todos sus secretos.",
+      "defeat": "Fascinante… aún queda mucho por aprender.",
+      "unlockId": "orochimaru",
+      "chargedSkill": "orochimaruBossCharge",
+      "intro": [
+        "La vida humana es demasiado breve para aprender todos sus secretos.",
+        "Veamos qué puedo descubrir de tu cuerpo."
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Pain",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/pain.webp",
+      "colors": [
+        "#443344",
+        "#141422"
+      ],
+      "stats": {
+        "hp": 445,
+        "chakra": 150,
+        "attack": 13,
+        "defense": 10,
+        "speed": 9
+      },
+      "skills": [
+        "pain0",
+        "pain1",
+        "pain2",
+        "pain3",
+        "painBossCharge",
+        "ulti_pain_boss"
+      ],
+      "taunt": "Quien no conoce el dolor jamás comprenderá la paz.",
+      "defeat": "Tu respuesta a este odio merece ser escuchada.",
+      "unlockId": "pain",
+      "chargedSkill": "painBossCharge",
+      "intro": [
+        "Quien no conoce el dolor jamás comprenderá la paz.",
+        "Este mundo necesita conocer el sufrimiento."
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Minato Namikaze",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/minato.webp",
+      "colors": [
+        "#443344",
+        "#141422"
+      ],
+      "stats": {
+        "hp": 405,
+        "chakra": 140,
+        "attack": 13,
+        "defense": 10,
+        "speed": 15
+      },
+      "skills": [
+        "minato0",
+        "minato1",
+        "minato2",
+        "minato3",
+        "minatoBossCharge",
+        "ulti_minato_boss"
+      ],
+      "taunt": "Un combate puede decidirse en un instante.",
+      "defeat": "Has superado incluso mi velocidad. Protege aquello que amas.",
+      "unlockId": "minato",
+      "chargedSkill": "minatoBossCharge",
+      "intro": [
+        "Un combate puede decidirse en un instante.",
+        "No pierdas de vista las marcas que dejo atrás."
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Hashirama Senju",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/hashirama.webp",
+      "colors": [
+        "#52615a",
+        "#171b25"
+      ],
+      "stats": {
+        "hp": 440,
+        "chakra": 145,
+        "attack": 13,
+        "defense": 10,
+        "speed": 8
+      },
+      "skills": [
+        "hashirama0",
+        "hashirama1",
+        "hashirama2",
+        "hashirama3",
+        "hashiramaBossCharge",
+        "ulti_hashirama_boss"
+      ],
+      "taunt": "No quiero que los niños vuelvan a morir en guerras.",
+      "defeat": "Hasta un bosque necesita raíces fuertes.",
+      "unlockId": "hashirama",
+      "chargedSkill": "hashiramaBossCharge",
+      "intro": [
+        "No quiero que los niños vuelvan a morir en guerras.",
+        "Veamos si tu voluntad puede sostener la paz."
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Might Gai",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/gai.webp",
+      "colors": [
+        "#52615a",
+        "#171b25"
+      ],
+      "stats": {
+        "hp": 415,
+        "chakra": 145,
+        "attack": 13,
+        "defense": 10,
+        "speed": 13
+      },
+      "skills": [
+        "gai0",
+        "gai1",
+        "gai2",
+        "gai3",
+        "gaiBossCharge",
+        "ulti_gai_boss"
+      ],
+      "taunt": "¡La juventud arde incluso cuando todo parece perdido!",
+      "defeat": "¡El esfuerzo nunca habrá sido en vano!",
+      "unlockId": "gai",
+      "chargedSkill": "gaiBossCharge",
+      "intro": [
+        "¡La juventud arde incluso cuando todo parece perdido!",
+        "¡Muéstrame hasta dónde llega tu esfuerzo!"
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Kaguya Ōtsutsuki",
+      "rank": 6,
+      "symbol": "忍",
+      "image": "assets/characters/kaguya.jpg",
+      "colors": [
+        "#52615a",
+        "#171b25"
+      ],
+      "stats": {
+        "hp": 455,
+        "chakra": 145,
+        "attack": 13,
+        "defense": 10,
+        "speed": 8
+      },
+      "skills": [
+        "kaguya0",
+        "kaguya1",
+        "kaguya2",
+        "kaguya3",
+        "kaguyaBossCharge",
+        "ulti_kaguya_boss"
+      ],
+      "taunt": "Todo el chakra me pertenece.",
+      "defeat": "¿Por qué mis hijos vuelven a oponerse a mí?",
+      "unlockId": "kaguya",
+      "chargedSkill": "kaguyaBossCharge",
+      "intro": [
+        "Todo el chakra me pertenece.",
+        "No permitiré que me arrebates mi poder."
+      ]
+    }
+  ]
 }

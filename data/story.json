@@ -1,0 +1,6010 @@
+{
+  "stories": {
+    "naruto": {
+      "title": "El Sueño del Hokage",
+      "roles": {
+        "sasuke": "sasuke",
+        "lee": "lee",
+        "gaara": "gaara",
+        "kakashi": "kakashi",
+        "itachi": "itachi",
+        "jiraiya": "jiraiya",
+        "tsunade": "tsunade"
+      },
+      "chapters": [
+        {
+          "title": "El niño del Kyubi",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Konoha recuerda el ataque del Zorro de Nueve Colas. Naruto crece aislado y busca el reconocimiento de la aldea."
+                },
+                {
+                  "speaker": "kakashi",
+                  "text": "No confundas llamar la atención con ganarte la confianza."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Buscar compañeros en el Equipo 7",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Buscar compañeros en el Equipo 7."
+                    }
+                  ]
+                },
+                {
+                  "text": "Demostrar mi fuerza en solitario",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Demostrar mi fuerza en solitario."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Los cascabeles",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "El Equipo 7 debe aprender a trabajar unido para superar la prueba de su maestro."
+                },
+                {
+                  "speaker": "kakashi",
+                  "text": "Un ninja que abandona a sus compañeros no entiende esta prueba."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Compartir la comida con mis compañeros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Compartir la comida con mis compañeros."
+                    }
+                  ]
+                },
+                {
+                  "text": "Intentar arrebatarle los cascabeles",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Intentar arrebatarle los cascabeles."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.68
+            }
+          ]
+        },
+        {
+          "title": "El examen chunin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Rock Lee demuestra que el esfuerzo puede desafiar a los prodigios. El examen pone a prueba a toda una generación."
+                },
+                {
+                  "speaker": "lee",
+                  "text": "¡No pienso permitir que el talento decida mi destino!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Reconocer su esfuerzo",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Reconocer su esfuerzo."
+                    }
+                  ]
+                },
+                {
+                  "text": "Competir para ser el mejor",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Competir para ser el mejor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "lee",
+              "hpScale": 0.77
+            }
+          ]
+        },
+        {
+          "title": "El monstruo de la arena",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Durante la invasión de Konoha, Gaara pierde el control. Naruto reconoce en él su propia soledad."
+                },
+                {
+                  "speaker": "gaara",
+                  "text": "¿Por qué arriesgas tu vida por otras personas?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Proteger a mis amigos y comprender a Gaara",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Proteger a mis amigos y comprender a Gaara."
+                    }
+                  ]
+                },
+                {
+                  "text": "Enfrentar su poder con el mío",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Enfrentar su poder con el mío."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "gaara",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "El entrenamiento del Rasengan",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Jiraiya lleva a Naruto en busca de Tsunade y le enseña a controlar una esfera de chakra."
+                },
+                {
+                  "speaker": "jiraiya",
+                  "text": "La técnica requiere concentración, no solo energía."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Aceptar la ayuda de mi maestro",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Aceptar la ayuda de mi maestro."
+                    }
+                  ]
+                },
+                {
+                  "text": "Repetir la técnica hasta dominarla",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Repetir la técnica hasta dominarla."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "jiraiya",
+              "hpScale": 0.94
+            }
+          ]
+        },
+        {
+          "title": "El Valle del Fin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Sasuke abandona Konoha buscando poder. Naruto intenta impedir que rompa sus vínculos."
+                },
+                {
+                  "speaker": "sasuke",
+                  "text": "No puedes decidir mi camino por mí."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Recordarle que sigue siendo mi amigo",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Recordarle que sigue siendo mi amigo."
+                    }
+                  ]
+                },
+                {
+                  "text": "Obligarlo a regresar mediante la fuerza",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Obligarlo a regresar mediante la fuerza."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 1.02
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El sueño cumplido",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Naruto y Sasuke reconstruyen su vínculo. Años después, Naruto alcanza el cargo de Hokage."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El poder sin promesa",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Naruto vence, pero su obsesión por la fuerza retrasa la reconciliación."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "Un camino compartido",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Naruto sigue trabajando por la paz y por recuperar la confianza de Sasuke."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "sasuke": {
+      "title": "Venganza o Camino",
+      "roles": {
+        "naruto": "naruto",
+        "lee": "lee",
+        "gaara": "gaara",
+        "kakashi": "kakashi",
+        "itachi": "itachi",
+        "jiraiya": "jiraiya",
+        "tsunade": "tsunade"
+      },
+      "chapters": [
+        {
+          "title": "La noche del clan Uchiha",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Sasuke recuerda la masacre de su clan y la imagen de su hermano. Su infancia queda marcada por la venganza."
+                },
+                {
+                  "speaker": "itachi",
+                  "text": "¿Qué harás con el odio que llevas dentro?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Conservar el recuerdo de mi familia",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Conservar el recuerdo de mi familia."
+                    }
+                  ]
+                },
+                {
+                  "text": "Convertir el odio en fuerza",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Convertir el odio en fuerza."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El Equipo 7",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "La rivalidad con Naruto y las enseñanzas de Kakashi empiezan a romper su aislamiento."
+                },
+                {
+                  "speaker": "kakashi",
+                  "text": "La venganza no te devolverá lo que perdiste."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Confiar en el equipo",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Confiar en el equipo."
+                    }
+                  ]
+                },
+                {
+                  "text": "Perfeccionar el Chidori",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Perfeccionar el Chidori."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.68
+            }
+          ]
+        },
+        {
+          "title": "El examen y la marca",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "La marca maldita de Orochimaru ofrece poder a cambio de un precio. Rock Lee ya le ha mostrado sus límites."
+                },
+                {
+                  "speaker": "lee",
+                  "text": "No necesitas un atajo para superar tus límites."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Resistir la tentación de la marca",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Resistir la tentación de la marca."
+                    }
+                  ]
+                },
+                {
+                  "text": "Buscar más poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Buscar más poder."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "lee",
+              "hpScale": 0.77
+            }
+          ]
+        },
+        {
+          "title": "La ruptura",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Sasuke decide abandonar la aldea. Naruto lo alcanza en el Valle del Fin."
+                },
+                {
+                  "speaker": "naruto",
+                  "text": "¡No voy a dejar que te marches así!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Reconocer nuestra amistad",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Reconocer nuestra amistad."
+                    }
+                  ]
+                },
+                {
+                  "text": "Cortar todos mis lazos",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Cortar todos mis lazos."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "El hermano mayor",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tras años de entrenamiento, Sasuke encuentra a Itachi y exige respuestas por la masacre."
+                },
+                {
+                  "speaker": "itachi",
+                  "text": "Has llegado lejos. Ahora muéstrame tu respuesta."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Preguntar por la verdad del clan",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Preguntar por la verdad del clan."
+                    }
+                  ]
+                },
+                {
+                  "text": "Consumir mi odio en el duelo",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Consumir mi odio en el duelo."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "itachi",
+              "hpScale": 0.94
+            }
+          ]
+        },
+        {
+          "title": "El último enfrentamiento",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Después de conocer la verdad sobre Itachi y de combatir en la guerra, Sasuke plantea una revolución. Naruto se opone."
+                },
+                {
+                  "speaker": "naruto",
+                  "text": "No tienes que cargar con todo tú solo."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Aceptar que el futuro puede ser compartido",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Aceptar que el futuro puede ser compartido."
+                    }
+                  ]
+                },
+                {
+                  "text": "Imponer mi propia justicia",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Imponer mi propia justicia."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 1.02
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La redención del Uchiha",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Sasuke acepta su responsabilidad y emprende un viaje de redención."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La revolución solitaria",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Sasuke impone su voluntad y queda aislado."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "El viaje de expiación",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Sasuke abandona la venganza, aunque aún debe aprender a confiar."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "lee": {
+      "title": "Esfuerzo contra Talento",
+      "roles": {
+        "naruto": "naruto",
+        "sasuke": "sasuke",
+        "gaara": "gaara",
+        "kakashi": "kakashi",
+        "itachi": "itachi",
+        "jiraiya": "jiraiya",
+        "tsunade": "tsunade"
+      },
+      "chapters": [
+        {
+          "title": "El alumno sin ninjutsu",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Lee no consigue dominar ninjutsu ni genjutsu. Might Guy reconoce su potencial en el taijutsu."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "Guy le enseña que la perseverancia también puede ser un talento."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Aceptar el apoyo de Guy",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Aceptar el apoyo de Guy."
+                    }
+                  ]
+                },
+                {
+                  "text": "Entrenar más allá de mis límites",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Entrenar más allá de mis límites."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El desafío al Uchiha",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Antes del examen chunin, Lee quiere demostrar que su velocidad puede superar al Sharingan."
+                },
+                {
+                  "speaker": "sasuke",
+                  "text": "Veamos si puedes sorprenderme."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Respetar al adversario",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Respetar al adversario."
+                    }
+                  ]
+                },
+                {
+                  "text": "Demostrar mi velocidad",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Demostrar mi velocidad."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 0.68
+            }
+          ]
+        },
+        {
+          "title": "Las puertas interiores",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "En las preliminares, Lee se enfrenta a la defensa de arena de Gaara y arriesga su cuerpo."
+                },
+                {
+                  "speaker": "gaara",
+                  "text": "Tu velocidad no bastará contra mi arena."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Recordar las enseñanzas de Guy",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Recordar las enseñanzas de Guy."
+                    }
+                  ]
+                },
+                {
+                  "text": "Abrir las puertas interiores",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Abrir las puertas interiores."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "gaara",
+              "hpScale": 0.77
+            }
+          ]
+        },
+        {
+          "title": "Una operación decisiva",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tras sufrir graves lesiones, Lee debe decidir si acepta la arriesgada operación de Tsunade."
+                },
+                {
+                  "speaker": "tsunade",
+                  "text": "No puedo prometerte que todo saldrá bien."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Confiar en la medicina y mis amigos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Confiar en la medicina y mis amigos."
+                    }
+                  ]
+                },
+                {
+                  "text": "Aferrarme a mi sueño de combatir",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Aferrarme a mi sueño de combatir."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Volver a caminar",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Lee se recupera y vuelve a entrenar. Naruto le acompaña en una práctica de rehabilitación imaginada para el juego."
+                },
+                {
+                  "speaker": "naruto",
+                  "text": "¡Vamos, todavía nos quedan muchos sueños!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Respetar el ritmo de recuperación",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Respetar el ritmo de recuperación."
+                    }
+                  ]
+                },
+                {
+                  "text": "Poner a prueba mi resistencia",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Poner a prueba mi resistencia."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 0.94
+            }
+          ]
+        },
+        {
+          "title": "La voluntad de Guy",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Durante la guerra, Lee comprende el sacrificio de su maestro. Un último entrenamiento imaginado con Kakashi pone a prueba su madurez."
+                },
+                {
+                  "speaker": "kakashi",
+                  "text": "Honrar a Guy también significa cuidar tu futuro."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Transmitir sus enseñanzas",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Transmitir sus enseñanzas."
+                    }
+                  ]
+                },
+                {
+                  "text": "Superar mi marca personal",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Superar mi marca personal."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 1.02
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La juventud perdura",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Lee transmite a otros la perseverancia de Guy."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El precio de los límites",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Lee supera sus marcas, pero debe detenerse para recuperarse."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "Un paso más",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Lee continúa entrenando sin olvidar su salud."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gaara": {
+      "title": "Arena y Soledad",
+      "roles": {
+        "naruto": "naruto",
+        "sasuke": "sasuke",
+        "lee": "lee",
+        "kakashi": "kakashi",
+        "itachi": "itachi",
+        "jiraiya": "jiraiya",
+        "tsunade": "tsunade"
+      },
+      "chapters": [
+        {
+          "title": "El hijo de la arena",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Gaara nace como jinchuriki de Shukaku. La muerte de su madre y la traición de Yashamaru alimentan su aislamiento."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "El miedo de la aldea acaba convirtiéndose en miedo a confiar."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Conservar la esperanza de ser querido",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Conservar la esperanza de ser querido."
+                    }
+                  ]
+                },
+                {
+                  "text": "Depender únicamente de mi arena",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Depender únicamente de mi arena."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El examen chunin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "En Konoha, un especialista en taijutsu consigue atravesar su defensa."
+                },
+                {
+                  "speaker": "lee",
+                  "text": "¡Mi esfuerzo no se detendrá ante tu arena!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Reconocer el valor del rival",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Reconocer el valor del rival."
+                    }
+                  ]
+                },
+                {
+                  "text": "Demostrar que nadie puede tocarme",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Demostrar que nadie puede tocarme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "lee",
+              "hpScale": 0.68
+            }
+          ]
+        },
+        {
+          "title": "Un espejo inesperado",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Naruto se enfrenta a Gaara durante la invasión y le muestra otra forma de vivir con la soledad."
+                },
+                {
+                  "speaker": "naruto",
+                  "text": "Yo también conozco ese dolor."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Escuchar a quien me comprende",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Escuchar a quien me comprende."
+                    }
+                  ]
+                },
+                {
+                  "text": "Rechazar su compasión",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Rechazar su compasión."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 0.77
+            }
+          ]
+        },
+        {
+          "title": "El quinto Kazekage",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Gaara decide proteger Suna. En una práctica ficticia, Lee visita la aldea como aliado."
+                },
+                {
+                  "speaker": "lee",
+                  "text": "¡Me alegra verte defender a los tuyos!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Fortalecer la alianza",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Fortalecer la alianza."
+                    }
+                  ]
+                },
+                {
+                  "text": "Perfeccionar mi defensa",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Perfeccionar mi defensa."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "lee",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "La amenaza Akatsuki",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Gaara recuerda su captura por Deidara y la extracción de Shukaku. Chiyo entrega su vida para salvarlo."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "Su regreso demuestra cuánto ha cambiado la aldea que antes le temía."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Honrar el sacrificio de Chiyo",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Honrar el sacrificio de Chiyo."
+                    }
+                  ]
+                },
+                {
+                  "text": "Prepararme para impedir otra captura",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Prepararme para impedir otra captura."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La alianza shinobi",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Gaara lidera a los ejércitos aliados. En una prueba ficticia previa a la guerra, Kakashi evalúa su estrategia."
+                },
+                {
+                  "speaker": "kakashi",
+                  "text": "Un comandante debe proteger a todos, no solo a su aldea."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Unir a las aldeas",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Unir a las aldeas."
+                    }
+                  ]
+                },
+                {
+                  "text": "Convertirme en su escudo más fuerte",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Convertirme en su escudo más fuerte."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 1.02
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El Kazekage de todos",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Gaara protege Suna y fortalece la alianza entre aldeas."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El escudo solitario",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Gaara protege la aldea sin permitir que nadie se acerque."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "La arena encuentra su hogar",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Gaara aprende poco a poco a confiar en sus aliados."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "kakashi": {
+      "title": "El Maestro que Copia",
+      "roles": {
+        "naruto": "naruto",
+        "sasuke": "sasuke",
+        "lee": "lee",
+        "gaara": "gaara",
+        "itachi": "itachi",
+        "jiraiya": "jiraiya",
+        "tsunade": "tsunade"
+      },
+      "chapters": [
+        {
+          "title": "El puente Kannabi",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Durante la tercera guerra, Kakashi pierde a Obito, recibe su Sharingan y aprende el valor de los compañeros."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "La pérdida de Rin profundiza una culpa que lo acompañará durante años."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Honrar la voluntad de Obito",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Honrar la voluntad de Obito."
+                    }
+                  ]
+                },
+                {
+                  "text": "Refugiarme en las reglas y el deber",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Refugiarme en las reglas y el deber."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Los años ANBU",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Kakashi sirve en las fuerzas especiales. Una práctica ficticia con Itachi refleja el peso de las misiones secretas."
+                },
+                {
+                  "speaker": "itachi",
+                  "text": "Hay órdenes que dejan heridas invisibles."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Escuchar a mi compañero",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Escuchar a mi compañero."
+                    }
+                  ]
+                },
+                {
+                  "text": "Concentrarme en la misión",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Concentrarme en la misión."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "itachi",
+              "hpScale": 0.68
+            }
+          ]
+        },
+        {
+          "title": "El Equipo 7",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Kakashi recibe a Naruto, Sasuke y Sakura y organiza la prueba de los cascabeles."
+                },
+                {
+                  "speaker": "naruto",
+                  "text": "¡Esta vez sí voy a conseguirlo!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Enseñar trabajo en equipo",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Enseñar trabajo en equipo."
+                    }
+                  ]
+                },
+                {
+                  "text": "Exigir disciplina absoluta",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Exigir disciplina absoluta."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 0.77
+            }
+          ]
+        },
+        {
+          "title": "El alumno que se aleja",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Kakashi intenta impedir que Sasuke se pierda en la venganza. El duelo representa una práctica alternativa."
+                },
+                {
+                  "speaker": "sasuke",
+                  "text": "No necesito que me protejas."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Intentar comprender su dolor",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Intentar comprender su dolor."
+                    }
+                  ]
+                },
+                {
+                  "text": "Frenarlo con mi técnica",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Frenarlo con mi técnica."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "La voluntad de fuego",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tras el ataque de Pain, Kakashi reflexiona sobre el precio de proteger Konoha. Tsunade organiza una prueba ficticia de preparación."
+                },
+                {
+                  "speaker": "tsunade",
+                  "text": "La aldea necesita maestros que sobrevivan."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Proteger a la próxima generación",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Proteger a la próxima generación."
+                    }
+                  ]
+                },
+                {
+                  "text": "Entrenar para la próxima amenaza",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Entrenar para la próxima amenaza."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "tsunade",
+              "hpScale": 0.94
+            }
+          ]
+        },
+        {
+          "title": "El sexto Hokage",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Después de la guerra, Kakashi debe preparar el futuro de la aldea. Naruto participa en una última evaluación amistosa."
+                },
+                {
+                  "speaker": "naruto",
+                  "text": "¡Sensei, ahora me toca demostrar lo que aprendí!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Confiar en la nueva generación",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Confiar en la nueva generación."
+                    }
+                  ]
+                },
+                {
+                  "text": "Mantener mi deber hasta el final",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Mantener mi deber hasta el final."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 1.02
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La nueva generación",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Kakashi asume el cargo de sexto Hokage y prepara el relevo."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El deber sin descanso",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Kakashi sigue cargando solo con sus responsabilidades."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "El legado del Equipo 7",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Kakashi encuentra equilibrio entre sus recuerdos y sus alumnos."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "itachi": {
+      "title": "La Sombra de la Aldea",
+      "roles": {
+        "naruto": "naruto",
+        "sasuke": "sasuke",
+        "lee": "lee",
+        "gaara": "gaara",
+        "kakashi": "kakashi",
+        "jiraiya": "jiraiya",
+        "tsunade": "tsunade"
+      },
+      "chapters": [
+        {
+          "title": "Un niño en la guerra",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Itachi presencia los horrores de la tercera guerra y crece deseando evitar otro conflicto."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "Su talento lo lleva a ANBU mientras aumentan las tensiones entre Konoha y los Uchiha."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Proteger a Sasuke",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Proteger a Sasuke."
+                    }
+                  ]
+                },
+                {
+                  "text": "Convertirme en un shinobi impecable",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Convertirme en un shinobi impecable."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El dilema del clan",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Shisui muere y el golpe de Estado parece inevitable. Itachi queda atrapado entre su clan y la aldea."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "La decisión que toma marcará para siempre a su hermano."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Priorizar la vida de Sasuke",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Priorizar la vida de Sasuke."
+                    }
+                  ]
+                },
+                {
+                  "text": "Asumir la misión sin vacilar",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Asumir la misión sin vacilar."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El exilio",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Itachi entra en Akatsuki tras la masacre. Un encuentro de entrenamiento ficticio con Kakashi evoca su antigua vida ANBU."
+                },
+                {
+                  "speaker": "kakashi",
+                  "text": "Tus silencios pesan más que tus palabras."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Ocultar la verdad para proteger a otros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Ocultar la verdad para proteger a otros."
+                    }
+                  ]
+                },
+                {
+                  "text": "Mantener mi fachada de enemigo",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Mantener mi fachada de enemigo."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.77
+            }
+          ]
+        },
+        {
+          "title": "El regreso a Konoha",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Itachi y Kisame buscan a Naruto. Jiraiya interviene para protegerlo."
+                },
+                {
+                  "speaker": "jiraiya",
+                  "text": "No permitiré que te lleves al muchacho."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Evitar daños innecesarios",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Evitar daños innecesarios."
+                    }
+                  ]
+                },
+                {
+                  "text": "Mantener la apariencia de la misión",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Mantener la apariencia de la misión."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "jiraiya",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "El duelo de los hermanos",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Itachi se enfrenta a Sasuke mientras su enfermedad avanza. Su intención secreta es liberarlo de Orochimaru."
+                },
+                {
+                  "speaker": "sasuke",
+                  "text": "¡Hoy responderás por todo lo que hiciste!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Dejarle una oportunidad de vivir",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Dejarle una oportunidad de vivir."
+                    }
+                  ]
+                },
+                {
+                  "text": "Llevar mi papel hasta el extremo",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Llevar mi papel hasta el extremo."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 0.94
+            }
+          ]
+        },
+        {
+          "title": "La verdad tras la muerte",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Reanimado durante la guerra, Itachi recupera su voluntad y ayuda a detener el Edo Tensei. Un duelo simbólico con Sasuke representa su despedida."
+                },
+                {
+                  "speaker": "sasuke",
+                  "text": "Quiero saber quién eras realmente."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Decirle que siempre lo quise",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Decirle que siempre lo quise."
+                    }
+                  ]
+                },
+                {
+                  "text": "Asumir las consecuencias de mis secretos",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Asumir las consecuencias de mis secretos."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 1.02
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El amor de un hermano",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Itachi se despide de Sasuke tras ayudar a detener la reanimación."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El secreto eterno",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Itachi desaparece sin explicar sus motivos."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "La verdad incompleta",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Sasuke conoce parte de la verdad y deberá decidir su propio futuro."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "tsunade": {
+      "title": "La Leyenda Regresa",
+      "roles": {
+        "naruto": "naruto",
+        "sasuke": "sasuke",
+        "lee": "lee",
+        "gaara": "gaara",
+        "kakashi": "kakashi",
+        "itachi": "itachi",
+        "jiraiya": "jiraiya"
+      },
+      "chapters": [
+        {
+          "title": "Los sueños de Nawaki",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tsunade recuerda a su hermano Nawaki y su sueño de ser Hokage, truncado por la guerra."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "La pérdida de Dan agrava su miedo a la sangre y la aleja de Konoha."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Conservar sus sueños",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Conservar sus sueños."
+                    }
+                  ]
+                },
+                {
+                  "text": "Protegerme de nuevas pérdidas",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Protegerme de nuevas pérdidas."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La leyenda de los sannin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tsunade recuerda sus años junto a Jiraiya y Orochimaru y su lucha por incorporar médicos a los equipos."
+                },
+                {
+                  "speaker": "jiraiya",
+                  "text": "Tu fuerza no está solo en los puños."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Defender la medicina ninja",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Defender la medicina ninja."
+                    }
+                  ]
+                },
+                {
+                  "text": "Perfeccionar mi fuerza física",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Perfeccionar mi fuerza física."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "jiraiya",
+              "hpScale": 0.68
+            }
+          ]
+        },
+        {
+          "title": "La apuesta de Naruto",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Naruto desafía su visión del mundo y promete dominar el Rasengan."
+                },
+                {
+                  "speaker": "naruto",
+                  "text": "¡Voy a demostrarte que ser Hokage merece la pena!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Volver a creer en ese sueño",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Volver a creer en ese sueño."
+                    }
+                  ]
+                },
+                {
+                  "text": "Poner a prueba su determinación",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Poner a prueba su determinación."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 0.77
+            }
+          ]
+        },
+        {
+          "title": "La quinta Hokage",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tsunade regresa a Konoha y acepta el cargo. Debe atender a Lee tras sus lesiones."
+                },
+                {
+                  "speaker": "lee",
+                  "text": "¡Quiero volver a ser un ninja!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Explicarle los riesgos y apoyarlo",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Explicarle los riesgos y apoyarlo."
+                    }
+                  ]
+                },
+                {
+                  "text": "Perfeccionar la técnica médica",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Perfeccionar la técnica médica."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La invasión de Pain",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tsunade utiliza a Katsuyu para proteger a los habitantes de Konoha. El duelo ficticio con Kakashi representa una preparación de emergencia."
+                },
+                {
+                  "speaker": "kakashi",
+                  "text": "Tenemos que mantener a salvo a los civiles."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Reservar chakra para curar",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Reservar chakra para curar."
+                    }
+                  ]
+                },
+                {
+                  "text": "Fortalecer mi resistencia",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Fortalecer mi resistencia."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.94
+            }
+          ]
+        },
+        {
+          "title": "La guerra de los cinco kage",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tsunade combate junto a los demás kage contra Madara. Gaara participa en una prueba simbólica de coordinación."
+                },
+                {
+                  "speaker": "gaara",
+                  "text": "No dejaremos que caiga la alianza."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Proteger a los aliados",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Proteger a los aliados."
+                    }
+                  ]
+                },
+                {
+                  "text": "Liberar toda mi fuerza",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Liberar toda mi fuerza."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "gaara",
+              "hpScale": 1.02
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La voluntad de sanar",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Tsunade protege a sus aliados y entrega el futuro a la siguiente generación."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La fuerza de la quinta",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Tsunade prolonga su mandato y se concentra en la defensa militar."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "La apuesta ganada",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Tsunade vuelve a confiar en los sueños de los jóvenes shinobi."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "jiraiya": {
+      "title": "El Ermitaño Viajero",
+      "roles": {
+        "naruto": "naruto",
+        "sasuke": "sasuke",
+        "lee": "lee",
+        "gaara": "gaara",
+        "kakashi": "kakashi",
+        "itachi": "itachi",
+        "tsunade": "tsunade"
+      },
+      "chapters": [
+        {
+          "title": "Los tres sannin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Jiraiya entrena con Hiruzen junto a Tsunade y Orochimaru. Durante la guerra reciben el título de sannin de Hanzo."
+                },
+                {
+                  "speaker": "tsunade",
+                  "text": "Deja de presumir y concéntrate."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Apoyar a mis compañeros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Apoyar a mis compañeros."
+                    }
+                  ]
+                },
+                {
+                  "text": "Perfeccionar mis invocaciones",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Perfeccionar mis invocaciones."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "tsunade",
+              "hpScale": 0.6
+            }
+          ]
+        },
+        {
+          "title": "Los huérfanos de la lluvia",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Jiraiya decide enseñar ninjutsu a Nagato, Yahiko y Konan tras encontrarlos en el País de la Lluvia."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "La profecía del Gran Sapo Sabio le hace preguntarse si uno de ellos cambiará el mundo."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Quedarme para enseñarles",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Quedarme para enseñarles."
+                    }
+                  ]
+                },
+                {
+                  "text": "Prepararlos para sobrevivir",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Prepararlos para sobrevivir."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El alumno de Minato",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Jiraiya recuerda a Minato y su esperanza en una generación capaz de romper el ciclo de odio."
+                },
+                {
+                  "speaker": "narrator",
+                  "text": "Años después, el hijo de Minato se convierte en su alumno."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Transmitir esa esperanza",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Transmitir esa esperanza."
+                    }
+                  ]
+                },
+                {
+                  "text": "Dominar técnicas para protegerla",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Dominar técnicas para protegerla."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La búsqueda de Tsunade",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Jiraiya y Naruto buscan a la futura quinta Hokage. La vieja amistad de los sannin vuelve a ponerse a prueba."
+                },
+                {
+                  "speaker": "tsunade",
+                  "text": "No me pidas que vuelva a creer tan fácilmente."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Recordarle a quienes amó",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Recordarle a quienes amó."
+                    }
+                  ]
+                },
+                {
+                  "text": "Desafiar su determinación",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Desafiar su determinación."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "tsunade",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "El niño de la profecía",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Jiraiya prepara a Naruto durante su viaje de entrenamiento."
+                },
+                {
+                  "speaker": "naruto",
+                  "text": "¡Enséñame todo lo que sabes, maestro!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Enseñarle a no rendirse",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Enseñarle a no rendirse."
+                    }
+                  ]
+                },
+                {
+                  "text": "Exigirle el máximo control del chakra",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Exigirle el máximo control del chakra."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 0.94
+            }
+          ]
+        },
+        {
+          "title": "El mensaje de la lluvia",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Jiraiya se infiltra en Amegakure y descubre el secreto de Pain. Como Pain no está en el plantel, el combate es una prueba simbólica de infiltración contra Itachi."
+                },
+                {
+                  "speaker": "itachi",
+                  "text": "Hay secretos por los que un shinobi arriesga la vida."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Enviar la información a Konoha",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Enviar la información a Konoha."
+                    }
+                  ]
+                },
+                {
+                  "text": "Arriesgarlo todo para completar la misión",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Arriesgarlo todo para completar la misión."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "itachi",
+              "hpScale": 1.02
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El legado del maestro",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "El mensaje de Jiraiya llega a Konoha y su esperanza perdura en Naruto."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El ermitaño regresa",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Jiraiya logra escapar de la misión y vuelve para advertir a Konoha."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "La profecía continúa",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Jiraiya deja sus enseñanzas en manos de Naruto, que deberá encontrar su propia respuesta."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "madara": {
+      "title": "El sueño de un mundo perfecto",
+      "roles": {
+        "lee": "lee",
+        "kakashi": "kakashi",
+        "naruto": "naruto",
+        "sasuke": "sasuke",
+        "gaara": "gaara"
+      },
+      "chapters": [
+        {
+          "title": "El río de los sueños",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Durante la era de los clanes, Madara conoce a Hashirama junto al río. Ambos sueñan con una paz que sus familias consideran imposible. El duelo de entrenamiento contra Lee es una recreación simbólica."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¿Qué precio estás dispuesto a pagar por la paz?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Confiar en el sueño compartido",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Confiar en el sueño compartido."
+                    }
+                  ]
+                },
+                {
+                  "text": "Anteponer la victoria del clan",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Anteponer la victoria del clan."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "lee",
+              "hpScale": 0.65
+            }
+          ]
+        },
+        {
+          "title": "La fundación de Konoha",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Tras perder a Izuna, Madara acepta una tregua con Hashirama y juntos fundan Konoha. Un duelo simbólico con Kakashi representa la tensión entre el clan y la aldea."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¿Qué precio estás dispuesto a pagar por la paz?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Proteger la nueva aldea",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Proteger la nueva aldea."
+                    }
+                  ]
+                },
+                {
+                  "text": "Exigir el control de la aldea",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Exigir el control de la aldea."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.75
+            }
+          ]
+        },
+        {
+          "title": "El Valle del Fin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Madara abandona Konoha y desafía a Hashirama. Sobrevive en secreto gracias a Izanagi. Naruto representa aquí la voluntad de Hashirama en un duelo simbólico."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¿Qué precio estás dispuesto a pagar por la paz?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Reconocer el valor de los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Reconocer el valor de los vínculos."
+                    }
+                  ]
+                },
+                {
+                  "text": "Perseguir el poder a cualquier precio",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Perseguir el poder a cualquier precio."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 0.8
+            }
+          ]
+        },
+        {
+          "title": "El plan de la Luna",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "En su escondite, Madara desarrolla el plan del Tsukuyomi Infinito y manipula a Obito. Sasuke representa las consecuencias de instrumentalizar a los Uchiha."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¿Qué precio estás dispuesto a pagar por la paz?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Cuestionar la manipulación",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Cuestionar la manipulación."
+                    }
+                  ]
+                },
+                {
+                  "text": "Continuar el plan sin dudar",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Continuar el plan sin dudar."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "El regreso del legendario Uchiha",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Reanimado durante la Cuarta Guerra Ninja, Madara se enfrenta a la alianza. Gaara dirige la resistencia."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¿Qué precio estás dispuesto a pagar por la paz?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Escuchar a la nueva generación",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Escuchar a la nueva generación."
+                    }
+                  ]
+                },
+                {
+                  "text": "Demostrar la superioridad del poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Demostrar la superioridad del poder."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "gaara",
+              "hpScale": 0.95
+            }
+          ]
+        },
+        {
+          "title": "El sueño que se rompe",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Madara alcanza el poder del Diez Colas y activa el Tsukuyomi Infinito. La traición de Zetsu Negro revela que su sueño fue manipulado. Este último duelo con Naruto permite explorar un desenlace alternativo."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¿Qué precio estás dispuesto a pagar por la paz?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué camino eliges?",
+              "options": [
+                {
+                  "text": "Renunciar a la ilusión",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Renunciar a la ilusión."
+                    }
+                  ]
+                },
+                {
+                  "text": "Defender el sueño infinito",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Defender el sueño infinito."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 1.0
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "Un sueño compartido",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Madara abandona la ilusión y acepta que la paz debe construirse entre todos."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El mundo de la ilusión",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa, Madara mantiene el Tsukuyomi Infinito, pero su victoria lo deja completamente solo."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "El último arrepentimiento",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Como en el desenlace del anime, Madara comprende su error y se despide de Hashirama tras la derrota de Kaguya."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "obito": {
+      "title": "El mundo que perdí",
+      "roles": {
+        "kakashi": "kakashi",
+        "madara": "madara",
+        "minato": "minato",
+        "naruto": "naruto"
+      },
+      "chapters": [
+        {
+          "title": "El equipo de Minato",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Obito entrena con Kakashi y Rin bajo la tutela de Minato."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No abandonaré a mis compañeros."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.65
+            }
+          ]
+        },
+        {
+          "title": "El puente Kannabi",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Obito queda sepultado y entrega su Sharingan a Kakashi. El duelo recrea su rivalidad."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Te confío mi sueño."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.7
+            }
+          ]
+        },
+        {
+          "title": "La pérdida de Rin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "La muerte de Rin destruye su esperanza. Madara le ofrece una salida."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¿Es este el mundo que quería proteger?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "madara",
+              "hpScale": 0.75
+            }
+          ]
+        },
+        {
+          "title": "El hombre enmascarado",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Obito ataca Konoha y se enfrenta a su antiguo maestro."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Ya no soy el alumno que conociste."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "minato",
+              "hpScale": 0.8
+            }
+          ]
+        },
+        {
+          "title": "La guerra ninja",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Obito desafía a la alianza y a su antiguo compañero."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No puedes devolverme lo que perdí."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.9
+            }
+          ]
+        },
+        {
+          "title": "El regreso de la esperanza",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Naruto cuestiona el sueño de Obito y le recuerda su antiguo ideal."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Todavía puedo elegir quién soy."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 1
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "Volver a la luz",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Obito renuncia a la ilusión y protege a sus compañeros."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El sueño eterno",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Obito persigue el sueño infinito, aunque pierde sus vínculos."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "El último sacrificio",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Obito acepta sus errores y entrega su vida para proteger el futuro."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "orochimaru": {
+      "title": "La búsqueda de la inmortalidad",
+      "roles": {
+        "jiraiya": "jiraiya",
+        "tsunade": "tsunade",
+        "kakashi": "kakashi",
+        "itachi": "itachi",
+        "sasuke": "sasuke"
+      },
+      "chapters": [
+        {
+          "title": "Los tres Sannin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Orochimaru entrena junto a Jiraiya y Tsunade."
+                },
+                {
+                  "speaker": "player",
+                  "text": "El conocimiento no tiene límites."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "jiraiya",
+              "hpScale": 0.65
+            }
+          ]
+        },
+        {
+          "title": "Experimentos prohibidos",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Su obsesión por la inmortalidad lo enfrenta a los ideales de Tsunade. Duelo alternativo."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No aceptaré los límites de la naturaleza."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "tsunade",
+              "hpScale": 0.7
+            }
+          ]
+        },
+        {
+          "title": "La salida de Konoha",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Descubiertos sus experimentos, abandona la aldea. Kakashi representa a sus perseguidores."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Esta aldea ya no puede enseñarme nada."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.75
+            }
+          ]
+        },
+        {
+          "title": "La Akatsuki",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Orochimaru intenta apoderarse del Sharingan de Itachi."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Esos ojos guardan un secreto extraordinario."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "itachi",
+              "hpScale": 0.8
+            }
+          ]
+        },
+        {
+          "title": "El recipiente perfecto",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Sasuke se rebela contra su maestro."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Tu poder podría abrirme todas las puertas."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 0.9
+            }
+          ]
+        },
+        {
+          "title": "Una nueva curiosidad",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Durante la guerra, Orochimaru decide observar el camino de Sasuke. Duelo alternativo."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Quizá sea más interesante observar que controlar."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 1
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "Un nuevo propósito",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Orochimaru dedica sus conocimientos a proteger vidas."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La obsesión sin fin",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Orochimaru continúa su búsqueda de la inmortalidad sin límites."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "El observador",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Orochimaru decide observar el futuro de Sasuke."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "pain": {
+      "title": "El ciclo del odio",
+      "roles": {
+        "jiraiya": "jiraiya",
+        "obito": "obito",
+        "orochimaru": "orochimaru",
+        "kakashi": "kakashi",
+        "naruto": "naruto"
+      },
+      "chapters": [
+        {
+          "title": "Los huérfanos de Ame",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Nagato, Yahiko y Konan sobreviven a la guerra y aprenden de Jiraiya."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Quiero un mundo donde nadie pase hambre."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "jiraiya",
+              "hpScale": 0.65
+            }
+          ]
+        },
+        {
+          "title": "El sueño de Yahiko",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "La primera Akatsuki busca la paz. El duelo con Obito anticipa su influencia."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No permitiré que destruyan nuestro sueño."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "obito",
+              "hpScale": 0.7
+            }
+          ]
+        },
+        {
+          "title": "El nacimiento de Pain",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "La muerte de Yahiko transforma a Nagato. Orochimaru representa la violencia de la guerra en un duelo simbólico."
+                },
+                {
+                  "speaker": "player",
+                  "text": "El dolor será nuestro lenguaje."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "orochimaru",
+              "hpScale": 0.75
+            }
+          ]
+        },
+        {
+          "title": "El maestro y el alumno",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Jiraiya investiga la Aldea de la Lluvia y descubre a Pain."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Maestro, sus ideales no cambiaron el mundo."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "jiraiya",
+              "hpScale": 0.8
+            }
+          ]
+        },
+        {
+          "title": "La invasión de Konoha",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Pain busca a Naruto y se enfrenta a Kakashi."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Conoceréis el dolor."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.9
+            }
+          ]
+        },
+        {
+          "title": "La respuesta de Naruto",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Naruto enfrenta a Pain y busca romper el ciclo de venganza."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¿Puedes ofrecer una paz distinta?"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 1
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "Romper el odio",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Nagato confía en Naruto y rompe el ciclo del odio."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La paz impuesta",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Pain impone su visión de la paz mediante el miedo."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "La última esperanza",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Nagato entrega sus últimas fuerzas para reparar el daño causado."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "minato": {
+      "title": "El relámpago de Konoha",
+      "roles": {
+        "jiraiya": "jiraiya",
+        "gaara": "gaara",
+        "kakashi": "kakashi",
+        "tsunade": "tsunade",
+        "obito": "obito",
+        "naruto": "naruto"
+      },
+      "chapters": [
+        {
+          "title": "El alumno de Jiraiya",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Minato aprende de Jiraiya y sueña con proteger Konoha."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Algún día protegeré a toda la aldea."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "jiraiya",
+              "hpScale": 0.65
+            }
+          ]
+        },
+        {
+          "title": "El relámpago amarillo",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Su técnica de teletransportación cambia el curso de la guerra. Gaara representa un rival simbólico."
+                },
+                {
+                  "speaker": "player",
+                  "text": "La velocidad puede salvar vidas."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "gaara",
+              "hpScale": 0.7
+            }
+          ]
+        },
+        {
+          "title": "El equipo de Minato",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Minato guía a Kakashi, Obito y Rin durante la guerra."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Un equipo debe confiar en sus compañeros."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.75
+            }
+          ]
+        },
+        {
+          "title": "El cuarto Hokage",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Minato asume el cargo y protege a su familia. Tsunade participa en un duelo de entrenamiento alternativo."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Ser Hokage significa cuidar de todos."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "tsunade",
+              "hpScale": 0.8
+            }
+          ]
+        },
+        {
+          "title": "La noche del Nueve Colas",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Un hombre enmascarado ataca Konoha y Minato lo enfrenta."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No dejaré que destruyas mi hogar."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "obito",
+              "hpScale": 0.9
+            }
+          ]
+        },
+        {
+          "title": "El legado de un padre",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Reanimado durante la guerra, Minato se reúne con Naruto. El duelo es una prueba alternativa."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Estoy orgulloso de la persona en que te has convertido."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decisión tomas?",
+              "options": [
+                {
+                  "text": "Proteger los vínculos",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "No olvidaré a quienes me acompañaron."
+                    }
+                  ]
+                },
+                {
+                  "text": "Confiar en mi propio poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.03
+                  },
+                  "reply": [
+                    {
+                      "speaker": "player",
+                      "text": "Seguiré mi propio camino."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 1
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El legado de Konoha",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Minato confía en la nueva generación y protege su legado."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El relámpago solitario",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Minato elige cargar solo con la defensa de la aldea."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "La voluntad de fuego",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Minato se despide de Naruto y le confía el futuro."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "hashirama": {
+      "title": "El dios de los shinobi",
+      "roles": {
+        "madara": "madara"
+      },
+      "chapters": [
+        {
+          "title": "El río y la amistad",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Conoce a Madara junto al río, sin saber que pertenece al clan enemigo."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No quiero que los niños vuelvan a morir en guerras."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Proteger a quienes me rodean",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Demostrar mi poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La guerra de los clanes",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Los clanes Senju y Uchiha se enfrentan; la paz parece imposible."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Buscar una salida sin más pérdidas",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Superar mis límites",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "madara",
+              "hpScale": 0.7
+            }
+          ]
+        },
+        {
+          "title": "La fundación de Konoha",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Hashirama y Madara fundan una aldea para proteger a los niños."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Debo decidir mi propio camino."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Escuchar a mis compañeros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Imponer mi voluntad",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El primer Hokage",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "El cargo de Hokage pone a prueba su amistad."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Proteger a quienes me rodean",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Demostrar mi poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "madara",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "El Valle del Fin",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Madara desafía a Hashirama en el Valle del Fin."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Debo decidir mi propio camino."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Buscar una salida sin más pérdidas",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Superar mis límites",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La voluntad del fuego",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Su legado debe sobrevivir a la guerra."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Escuchar a mis compañeros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Imponer mi voluntad",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "madara",
+              "hpScale": 1
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La voluntad del fuego",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "La aldea perdura gracias a los lazos que cultivaste."
+                        },
+                        {
+                          "speaker": "player",
+                          "text": "Hasta un bosque necesita raíces fuertes."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "El bosque invencible",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Tu poder impone una paz frágil."
+                        },
+                        {
+                          "speaker": "player",
+                          "text": "Hasta un bosque necesita raíces fuertes."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "Una paz incompleta",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "El sueño de reconciliación sigue pendiente."
+                    },
+                    {
+                      "speaker": "player",
+                      "text": "Hasta un bosque necesita raíces fuertes."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "gai": {
+      "title": "El poder de la juventud",
+      "roles": {
+        "kakashi": "kakashi",
+        "lee": "lee",
+        "madara": "madara"
+      },
+      "chapters": [
+        {
+          "title": "El legado de Dai",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Dai enseña a su hijo que el esfuerzo vale más que el talento."
+                },
+                {
+                  "speaker": "player",
+                  "text": "¡La juventud arde incluso cuando todo parece perdido!"
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Proteger a quienes me rodean",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Demostrar mi poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mi eterno rival",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Gai convierte su rivalidad con Kakashi en motivación."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Buscar una salida sin más pérdidas",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Superar mis límites",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "kakashi",
+              "hpScale": 0.7
+            }
+          ]
+        },
+        {
+          "title": "El maestro de Lee",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Lee encuentra un maestro que cree en él."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Debo decidir mi propio camino."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Escuchar a mis compañeros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Imponer mi voluntad",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La fuerza del esfuerzo",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "El entrenamiento demuestra que el taijutsu puede superar límites."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Proteger a quienes me rodean",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Demostrar mi poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "lee",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "La guerra ninja",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Gai protege a sus compañeros durante la guerra."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Debo decidir mi propio camino."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Buscar una salida sin más pérdidas",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Superar mis límites",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "La octava puerta",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Frente a Madara, decide cuánto sacrificar por sus amigos."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Escuchar a mis compañeros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Imponer mi voluntad",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "madara",
+              "hpScale": 1
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La juventud eterna",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Tus alumnos heredan tu voluntad."
+                        },
+                        {
+                          "speaker": "player",
+                          "text": "¡El esfuerzo nunca habrá sido en vano!"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La última puerta",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "Tu fuerza alcanza su límite para proteger a todos."
+                        },
+                        {
+                          "speaker": "player",
+                          "text": "¡El esfuerzo nunca habrá sido en vano!"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "Un nuevo entrenamiento",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "La rivalidad y el esfuerzo continúan."
+                    },
+                    {
+                      "speaker": "player",
+                      "text": "¡El esfuerzo nunca habrá sido en vano!"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "kaguya": {
+      "title": "El origen del chakra",
+      "roles": {
+        "madara": "madara",
+        "sasuke": "sasuke",
+        "naruto": "naruto"
+      },
+      "chapters": [
+        {
+          "title": "La llegada",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Kaguya llega a un mundo marcado por conflictos."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Todo el chakra me pertenece."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Proteger a quienes me rodean",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Demostrar mi poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El fruto prohibido",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "El fruto del árbol divino le concede un poder extraordinario."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Buscar una salida sin más pérdidas",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Superar mis límites",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "madara",
+              "hpScale": 0.7
+            }
+          ]
+        },
+        {
+          "title": "Los hijos del chakra",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Hagoromo y Hamura cuestionan su dominio."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Debo decidir mi propio camino."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Escuchar a mis compañeros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Imponer mi voluntad",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El sello lunar",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Sus hijos deciden sellarla para proteger al mundo."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Proteger a quienes me rodean",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Demostrar mi poder",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "sasuke",
+              "hpScale": 0.85
+            }
+          ]
+        },
+        {
+          "title": "El regreso",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "El plan de Zetsu permite su retorno durante la guerra."
+                },
+                {
+                  "speaker": "player",
+                  "text": "Debo decidir mi propio camino."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Buscar una salida sin más pérdidas",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Superar mis límites",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "El destino del mundo",
+          "steps": [
+            {
+              "type": "dialogue",
+              "lines": [
+                {
+                  "speaker": "narrator",
+                  "text": "Naruto y Sasuke intentan sellarla nuevamente."
+                },
+                {
+                  "speaker": "player",
+                  "text": "No olvidaré lo que está en juego."
+                }
+              ]
+            },
+            {
+              "type": "choice",
+              "prompt": "¿Qué decides?",
+              "options": [
+                {
+                  "text": "Escuchar a mis compañeros",
+                  "effects": {
+                    "bond": 1,
+                    "defense": 0.05
+                  }
+                },
+                {
+                  "text": "Imponer mi voluntad",
+                  "effects": {
+                    "power": 1,
+                    "attack": 0.05
+                  }
+                }
+              ]
+            },
+            {
+              "type": "battle",
+              "opponent": "naruto",
+              "hpScale": 1
+            },
+            {
+              "type": "branch",
+              "cases": [
+                {
+                  "if": {
+                    "bond": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "Un mundo sin cadenas",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa renuncias al dominio absoluto."
+                        },
+                        {
+                          "speaker": "player",
+                          "text": "¿Por qué mis hijos vuelven a oponerse a mí?"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "if": {
+                    "power": 4
+                  },
+                  "steps": [
+                    {
+                      "type": "ending",
+                      "title": "La diosa del chakra",
+                      "lines": [
+                        {
+                          "speaker": "narrator",
+                          "text": "En esta ruta alternativa impones tu voluntad al mundo."
+                        },
+                        {
+                          "speaker": "player",
+                          "text": "¿Por qué mis hijos vuelven a oponerse a mí?"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "else": [
+                {
+                  "type": "ending",
+                  "title": "El sello eterno",
+                  "lines": [
+                    {
+                      "speaker": "narrator",
+                      "text": "Los shinobi consiguen sellarte de nuevo."
+                    },
+                    {
+                      "speaker": "player",
+                      "text": "¿Por qué mis hijos vuelven a oponerse a mí?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -15,6 +15,8 @@ export class DialogueManager {
     });
   }
 
+  cancel() { clearInterval(this.timer); this.lines = []; this.onDone = null; this.typing = false; }
+
   start(lines, onDone) {
     this.lines = [...lines];
     this.onDone = onDone;
@@ -23,7 +25,7 @@ export class DialogueManager {
 
   next() {
     const line = this.lines.shift();
-    if (!line) { this.onDone(); return; }
+    if (!line) { const done = this.onDone; this.onDone = null; done?.(); return; }
     this.nameEl.textContent = line.speaker;
     this.type(line.text);
   }

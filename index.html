@@ -8,15 +8,41 @@
 </head>
 <body>
   <button id="btn-mute" title="Silenciar">🔊</button>
+  <button id="btn-menu" hidden>← Volver al menú</button>
+  <div id="scroll-toast" role="status" hidden></div>
   <main id="game">
     <section id="screen-title" class="screen active">
-      <h1>忍 Shinobi Duel</h1>
-      <p>Torneo de combate por turnos. Derrota a cinco rivales seguidos.</p>
-      <button id="btn-start" class="primary">Empezar</button>
+      <h1><button id="btn-secret" type="button" aria-label="忍">忍</button> Shinobi Duel</h1>
+      <p>Combate por turnos con shinobi. Elige cómo quieres jugar.</p>
+      <button id="btn-story" class="primary">📖 Modo Historia</button>
+      <button id="btn-start" class="primary secondary">🏆 Torneo</button>
+      <button id="btn-survival" class="primary secondary">⚔ Modo Supervivencia</button>
+      <button id="btn-scrolls" class="primary secondary">📜 Archivo de pergaminos</button>
+      <button id="btn-reset-progress" class="reset-progress" disabled>↺ Restablecer progreso</button>
+      <p id="reset-status" role="status" aria-live="polite"></p>
     </section>
+    <section id="screen-scrolls" class="screen"><h2>Archivo de pergaminos shinobi</h2><p id="scroll-progress"></p><div id="scroll-list"></div><h2>Galería de finales</h2><div id="ending-gallery"></div><button id="btn-scroll-back" class="primary">Volver al menú</button></section>
     <section id="screen-roster" class="screen">
       <h2>Elige tu shinobi</h2>
       <div id="roster"></div>
+    </section>
+    <section id="screen-chapter" class="screen">
+      <p id="chapter-number"></p>
+      <h2 id="chapter-title"></h2>
+      <small>Clic para continuar</small>
+    </section>
+    <section id="screen-choice" class="screen">
+      <div class="dialogue-box choice-box">
+        <h3 id="choice-prompt"></h3>
+        <div id="choice-options"></div>
+      </div>
+    </section>
+    <section id="screen-survival" class="screen"><h2>Resistencia shinobi</h2><p id="survival-info"></p><p id="survival-record"></p><button id="btn-survival-next" class="primary">Siguiente combate</button></section>
+    <section id="screen-shop" class="screen">
+      <h2>🏮 Tienda shinobi</h2><p>Un descanso antes de volver al combate. Las mejoras duran solo esta partida.</p>
+      <p id="shop-balance" aria-live="polite"></p><p id="shop-stats"></p>
+      <div id="shop-items"></div><p id="shop-message" role="status"></p>
+      <button id="btn-shop-next" class="primary">Continuar supervivencia →</button>
     </section>
     <section id="screen-bracket" class="screen">
       <h2>Camino al trofeo</h2>
@@ -38,7 +64,7 @@
           <h3 id="enemy-name"></h3>
           <div class="bar hp"><i id="enemy-hp"></i></div><small id="enemy-hp-text"></small>
           <div class="bar chakra"><i id="enemy-chakra"></i></div><small id="enemy-chakra-text"></small>
-          <div class="status" id="enemy-status"></div>
+          <div class="bar ultimate"><i id="enemy-ultimate"></i></div><small id="enemy-ultimate-text"></small><div class="status" id="enemy-status"></div>
         </div>
         <div class="sprite" id="enemy-panel"><div class="portrait" id="enemy-portrait"></div></div>
         <div class="sprite" id="player-panel"><div class="portrait" id="player-portrait"></div></div>
@@ -46,7 +72,7 @@
           <h3 id="player-name"></h3>
           <div class="bar hp"><i id="player-hp"></i></div><small id="player-hp-text"></small>
           <div class="bar chakra"><i id="player-chakra"></i></div><small id="player-chakra-text"></small>
-          <div class="status" id="player-status"></div>
+          <div class="bar ultimate"><i id="player-ultimate"></i></div><small id="player-ultimate-text"></small><div class="status" id="player-status"></div>
         </div>
         <div class="banner" id="banner"></div>
       </div>
@@ -55,10 +81,13 @@
         <div id="skills"></div>
       </div>
     </section>
+    <section id="screen-champion" class="screen">
+      <div class="champion-content"><div class="champion-trophy">🏆</div><h2>¡Campeón del torneo!</h2><p>Has vencido a los cinco rivales.</p><p>¡Enhorabuena, shinobi!</p></div>
+    </section>
     <section id="screen-result" class="screen">
       <h2 id="result-title"></h2>
       <p id="result-text"></p>
-      <button id="btn-again" class="primary">Jugar de nuevo</button>
+      <button id="btn-again" class="primary">Volver al menú</button>
     </section>
   </main>
   <script type="module" src="scripts/app.js"></script>

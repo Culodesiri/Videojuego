@@ -24,7 +24,11 @@ export class Fighter {
     this.hp = this.maxHp;
     this.chakra = this.maxChakra;
     this.clearStatus();
+    this.resetUltimate();
   }
+
+  resetUltimate() { this.ultimate = 0; this.ultimateUsed = false; }
+  gainUltimate(n) { if (!this.ultimateUsed) this.ultimate = Math.min(100, this.ultimate + n * (this.ultimateRate || 1)); }
 
   clearStatus() {
     this.buffs = [];
@@ -41,11 +45,19 @@ export class Fighter {
     return this.base[name] * (1 + bonus);
   }
 
-  canUse(skill) { return this.chakra >= skill.cost; }
-  takeDamage(amount) { this.hp = Math.max(0, this.hp - amount); }
+  canUse(skill) { return !!skill && this.chakra >= skill.cost && (!skill.ultimate || (!this.ultimateUsed && this.ultimate >= 100)); }
+  takeDamage(amount) { this.hp = Math.max(0, this.hp - amount); this.gainUltimate(Math.min(20, Math.ceil(amount / 4))); }
   heal(amount) { this.hp = Math.min(this.maxHp, this.hp + amount); }
   gainChakra(amount) { this.chakra = Math.min(this.maxChakra, this.chakra + amount); }
   addBuff(stat, amount, turns) { this.buffs.push({ stat, amount, turns }); }
+
+  // Permanent upgrades (used by the story mode): +10% attack is boostStat('attack', 0.1).
+  boostStat(stat, ratio) { this.base[stat] *= 1 + ratio; }
+
+  boostMaxHp(ratio) {
+    this.maxHp = Math.round(this.maxHp * (1 + ratio));
+    this.hp = this.maxHp;
+  }
 
   tickBuffs() {
     this.buffs.forEach((b) => b.turns--);
@@ -61,7 +73,7 @@ export class Fighter {
   snapshot() {
     return {
       hp: this.hp, maxHp: this.maxHp, chakra: this.chakra, maxChakra: this.maxChakra,
-      buffs: this.buffs.map((b) => b.stat), burning: !!this.burn, stunned: this.stunned
+      ultimate: this.ultimate, ultimateUsed: this.ultimateUsed, buffs: this.buffs.map((b) => b.stat), burning: !!this.burn, stunned: this.stunned
     };
   }
 }

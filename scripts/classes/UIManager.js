@@ -1,20 +1,26 @@
 // Everything that touches the DOM during menus and battles.
 export class UIManager {
   constructor() {
+    this.eventToken = 0;
+    this.sceneBag = [];
+    this.lastScene = null;
     this.screens = document.querySelectorAll('.screen');
     this.defaultFx = { buff: '✨', guard: '🛡️', focus: '💠' };
     document.addEventListener('keydown', (e) => {
-      document.querySelectorAll('#skills .skill')[Number(e.key) - 1]?.click();
+      if (!this.$('screen-choice').classList.contains('active') && !this.$('screen-battle').classList.contains('active')) return;
+      const selector = this.$('screen-choice').classList.contains('active') ? '#choice-options .choice' : '#skills .skill';
+      document.querySelectorAll(selector)[Number(e.key) - 1]?.click();
     });
   }
 
   $(id) { return document.getElementById(id); }
 
   show(name) {
+    this.$('btn-menu').hidden = name === 'title' || name === 'champion' || name === 'result';
     this.screens.forEach((s) => s.classList.toggle('active', s.id === `screen-${name}`));
   }
 
-  renderRoster(characters, onPick) {
+  renderRoster(characters, onPick, getSubtitle = () => '') {
     const holder = this.$('roster');
     holder.innerHTML = '';
     characters.forEach((c, index) => {
@@ -22,6 +28,7 @@ export class UIManager {
       card.className = 'card';
       card.style.setProperty('--i', index);
       card.innerHTML = `<div class="portrait"></div><h3>${c.name}</h3>
+        ${getSubtitle(c) ? `<p class="story-title">📖 ${getSubtitle(c)}</p>` : ''}
         <p>Vida ${c.stats.hp} · Ataque ${c.stats.attack}<br>Defensa ${c.stats.defense} · Velocidad ${c.stats.speed}</p>`;
       this.renderPortrait(card.querySelector('.portrait'), c);
       card.addEventListener('click', () => onPick(c));
@@ -52,21 +59,41 @@ export class UIManager {
       const node = document.createElement('div');
       node.className = `node ${state}`;
       node.style.setProperty('--i', index);
-      node.innerHTML = `<div class="portrait"></div><strong>${character.name}</strong><small>${labels[state]}</small>`;
-      this.renderPortrait(node.querySelector('.portrait'), character);
+      const hidden = state === 'current' || state === 'pending';
+      node.innerHTML = `<div class="portrait"></div><strong>${hidden ? '???' : character.name}</strong><small>${labels[state]}</small>`;
+      if (hidden) {
+        const portrait = node.querySelector('.portrait');
+        portrait.textContent = '?';
+        portrait.style.background = 'linear-gradient(135deg,#242638,#10111a)';
+      } else this.renderPortrait(node.querySelector('.portrait'), character);
       holder.appendChild(node);
     });
     const trophy = document.createElement('div');
     trophy.className = 'node trophy';
     trophy.innerHTML = '<div class="portrait">🏆</div><strong>Campeón</strong>';
     holder.appendChild(trophy);
-    this.$('bracket-info').textContent = `Combate ${current + 1} de ${opponents.length}: te enfrentas a ${opponents[current].name}`;
+    this.$('bracket-info').textContent = `Combate ${current + 1} de ${opponents.length}: rival desconocido`;
   }
 
-  setupBattle(player, enemy, index, total) {
-    this.$('fight-label').textContent = `Combate ${index + 1} de ${total}`;
+  nextScene() {
+    if (!this.sceneBag.length) {
+      this.sceneBag = ['forest','valley','ruins','desert','snow','rain','coast'];
+      for (let i = this.sceneBag.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [this.sceneBag[i], this.sceneBag[j]] = [this.sceneBag[j], this.sceneBag[i]];
+      }
+      if (this.sceneBag[0] === this.lastScene) this.sceneBag.push(this.sceneBag.shift());
+    }
+    return this.lastScene = this.sceneBag.shift();
+  }
+
+  setupBattle(player, enemy, label, banner) {
+    this.$('arena').classList.toggle('secret-arena', enemy.data.id === 'secret');
+    this.$('arena').classList.remove('secret-phase');
+    this.$('arena').dataset.scene = enemy.data.id === 'secret' ? 'moon' : this.nextScene();
+    this.$('fight-label').textContent = label;
     this.$('log').innerHTML = '';
-    this.showBanner(`¡Combate ${index + 1}!`);
+    this.showBanner(banner);
     [['player', player], ['enemy', enemy]].forEach(([side, fighter]) => {
       this.$(`${side}-name`).textContent = fighter.name;
       this.renderPortrait(this.$(`${side}-portrait`), fighter);
@@ -84,6 +111,8 @@ export class UIManager {
       this.$(`${side}-hp-text`).textContent = `Vida ${s.hp} / ${s.maxHp}`;
       this.$(`${side}-chakra`).style.width = `${(100 * s.chakra) / s.maxChakra}%`;
       this.$(`${side}-chakra-text`).textContent = `Chakra ${s.chakra} / ${s.maxChakra}`;
+      this.$(`${side}-ultimate`).style.width = `${s.ultimate}%`;
+      this.$(`${side}-ultimate-text`).textContent = s.ultimateUsed ? "Ulti utilizada" : `Ulti ${s.ultimate}%`;
       const icons = s.buffs.map((b) => (b === 'attack' ? '⚔️↑' : '🛡️↑'));
       if (s.burning) icons.push('🔥');
       if (s.stunned) icons.push('💫');
@@ -91,13 +120,14 @@ export class UIManager {
     }
   }
 
-  renderSkills(skills, chakra, onChoose) {
+  renderSkills(skills, chakra, onChoose, fighter) {
     const holder = this.$('skills');
     holder.innerHTML = '';
     skills.forEach((skill, i) => {
       const button = document.createElement('button');
       button.className = 'skill';
-      button.disabled = chakra < skill.cost;
+      button.disabled = chakra < skill.cost || (skill.ultimate && (!fighter || !fighter.canUse(skill)));
+      if (skill.ultimate) button.classList.add('ultimate-skill');
       button.innerHTML = `<strong>${i + 1}. ${skill.name}</strong><small>${skill.cost ? `${skill.cost} chakra` : 'Gratis'} · ${skill.desc}</small>`;
       button.addEventListener('click', () => onChoose(skill));
       holder.appendChild(button);
@@ -105,7 +135,9 @@ export class UIManager {
   }
 
   async playEvents(events, audio) {
+    const token = this.eventToken;
     for (const event of events) {
+      if (token !== this.eventToken) return;
       this.addLog(this.describe(event));
       this.updateState(event.state);
       this.animate(event, audio);
@@ -117,6 +149,23 @@ export class UIManager {
     const sprite = this.$(`${event.side}-panel`);
     const skillFx = event.skill?.fx;
     switch (event.type) {
+      case 'ultimate':
+        this.showBanner(event.skill.name); this.flash(this.$('arena'), 'ulti-flash', 1000); this.showFx(sprite, '🌟'); break;
+      case 'charge':
+        this.showBanner('¡Una energía aterradora! Prepárate para defenderte.');
+        break;
+      case 'exposed':
+        this.showBanner('¡El enemigo está expuesto durante el próximo turno!');
+        break;
+      case 'finalPhase':
+        this.showBanner('¡Última fase!');
+        this.flash(this.$('arena'), 'shake');
+        break;
+      case 'awakening':
+        this.$('arena').classList.add('secret-phase');
+        this.showBanner('¡El poder oculto despierta!');
+        this.flash(this.$('arena'), 'shake');
+        break;
       case 'use':
         if (event.skill.type === 'damage') this.flash(sprite, 'attack');
         else if (event.skill.type !== 'heal') this.showFx(sprite, skillFx || this.defaultFx[event.skill.type]);
@@ -196,6 +245,11 @@ export class UIManager {
 
   describe(e) {
     switch (e.type) {
+      case 'ultimate': return `${e.name}: ${e.skill.quote} ¡${e.skill.name}!`;
+      case 'charge': return '???: Contempla el abismo. (Ataque devastador el próximo turno: usa Defensa).';
+      case 'exposed': return 'La figura queda vulnerable durante el próximo turno. ¡Ataca ahora!';
+      case 'finalPhase': return '???: No permitiré que esto termine así. Su poder vuelve a aumentar.';
+      case 'awakening': return '???: Hasta ahora solo estaba jugando contigo. Su poder aumenta.';
       case 'use': return `${e.name} usa ${e.skill.name}.`;
       case 'damage': return `${e.name} recibe ${e.amount} de daño${e.crit ? ' (¡crítico!)' : ''}.`;
       case 'miss': return `¡El ataque falla contra ${e.name}!`;
@@ -216,6 +270,44 @@ export class UIManager {
     line.textContent = text;
     log.appendChild(line);
     log.scrollTop = log.scrollHeight;
+  }
+
+  cancelChapter() { clearTimeout(this.chapterTimer); this.$('screen-chapter').onclick = null; }
+
+  showChapter(number, title, onDone) {
+    this.$('chapter-number').textContent = `Capítulo ${number}`;
+    this.$('chapter-title').textContent = title;
+    this.show('chapter');
+    const screen = this.$('screen-chapter');
+    const finish = () => {
+      this.cancelChapter();
+      screen.onclick = null;
+      onDone();
+    };
+    this.chapterTimer = setTimeout(finish, 3500);
+    screen.onclick = finish;
+  }
+
+  renderChoices(prompt, options, onPick) {
+    this.$('choice-prompt').textContent = prompt;
+    const holder = this.$('choice-options');
+    holder.innerHTML = '';
+    options.forEach((option, index) => {
+      const button = document.createElement('button');
+      button.className = 'choice';
+      button.disabled = Boolean(option.disabled);
+      button.textContent = `${index + 1}. ${option.text}`;
+      button.addEventListener('click', () => onPick(index));
+      holder.appendChild(button);
+    });
+    this.show('choice');
+  }
+
+  showEnding(title, summary, stats) {
+    const seconds = Math.round((Date.now() - stats.startedAt) / 1000);
+    this.$('result-title').textContent = title;
+    this.$('result-text').textContent = `${summary}. Rondas: ${stats.rounds} · Daño causado: ${stats.damage} · Tiempo: ${seconds} s`;
+    this.show('result');
   }
 
   showResult(victory, stats, name) {

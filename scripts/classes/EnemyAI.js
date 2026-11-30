@@ -4,6 +4,15 @@ export class EnemyAI {
 
   chooseSkill(self) {
     const usable = self.skills.filter((s) => self.canUse(s));
+    const ultimate = usable.find(s => s.ultimate);
+    if (ultimate) return ultimate;
+    if (self.data.id === 'secret') {
+      const normal = usable.filter(s => s.id !== self.data.chargedSkill);
+      const heal = normal.find(s => s.type === 'heal');
+      if (heal && self.hp < self.maxHp * .3 && this.rng() < .35) return heal;
+      const attacks = normal.filter(s => s.type === 'damage').sort((a,b) => b.power-a.power);
+      return this.rng() < .65 ? attacks[0] : attacks[attacks.length-1];
+    }
     const pick = (type) => usable.find((s) => s.type === type);
 
     if (pick('heal') && self.hp < self.maxHp * 0.35 && this.rng() < 0.8) return pick('heal');
