@@ -257,7 +257,12 @@ export class Game {
   // Shared by every mode: builds the battle and calls onEnd(winner) when it finishes.
   beginBattle(opponent, hpScale, label, banner, onEnd) {
     this.player.resetUltimate();
-    const enemy = Fighter.fromData(opponent, this.data, hpScale);
+    // Ajuste exclusivo del torneo, incluidos los jefes secretos.
+    const tournament = this.mode === 'tournament';
+    const balancedOpponent = tournament
+      ? { ...opponent, stats: { ...opponent.stats, attack: opponent.stats.attack * 0.95 } }
+      : opponent;
+    const enemy = Fighter.fromData(balancedOpponent, this.data, hpScale * (tournament ? 0.95 : 1));
     this.battle = new BattleSystem(this.player, enemy, new EnemyAI());
     this.onBattleEnd = onEnd;
     this.ui.show('battle');
