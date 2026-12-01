@@ -4,7 +4,7 @@ import { Achievements } from './Achievements.js';
 import { Fighter } from './Fighter.js';
 import { BattleSystem } from './BattleSystem.js';
 import { EnemyAI } from './EnemyAI.js';
-import { UIManager } from './UIManager.js';
+import { UIManager } from './UIManager.js?v=portrait3';
 import { DialogueManager } from './DialogueManager.js';
 import { AudioManager } from './AudioManager.js';
 import { StoryManager } from './StoryManager.js';
@@ -106,7 +106,7 @@ export class Game {
     this.ui.show('title');
   }
 
-  async loadJson(path) { return (await fetch(path)).json(); }
+  async loadJson(path) { return (await fetch(path, { cache: "no-store" })).json(); }
 
   on(id, handler) { document.getElementById(id).addEventListener('click', handler); }
 

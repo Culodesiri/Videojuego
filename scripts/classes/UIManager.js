@@ -1,3 +1,4 @@
+import { portraits } from './Portraits.js';
 // Everything that touches the DOM during menus and battles.
 export class UIManager {
   constructor() {
@@ -44,7 +45,8 @@ export class UIManager {
     const request = Symbol('portrait');
     element.portraitRequest = request;
     const data = character.data || character;
-    const paths = [...new Set([character.image, data.imageFallback].filter(Boolean))];
+    const identity = data.unlockId || data.id;
+    const paths = [...new Set([portraits[identity], character.image, data.image, data.imageFallback].filter(Boolean))];
     const load = (index) => {
       if (element.portraitRequest !== request || index >= paths.length) return;
       const image = new Image();
